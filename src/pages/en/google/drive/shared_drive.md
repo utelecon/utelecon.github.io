@@ -26,7 +26,7 @@ The counterpart of “Shared drives” is “**My Drive**”. All files and fold
 
 ### Using with a UTokyo account
 
-This page explains how to use the shared drives with your "[ECCS Cloud Email](/en/google/)" account of the University of Tokyo. However, please note that the creation and management of shared drives via ECCS Cloud Email are restricted due to storage limitations. For more details, please refer to "[ECCS Storage Management System](/google/drive/storage/)".
+This page explains how to use the shared drives with your "[ECCS Cloud Email](/en/google/)" account of the University of Tokyo. However, please note that the creation and management of shared drives via ECCS Cloud Email are restricted due to storage limitations. For more details, please refer to "[ECCS Storage Management System](/en/google/drive/storage/)".
 
 ## Procedure for using shared drives
 
