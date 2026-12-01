@@ -4,6 +4,254 @@ breadcrumb:
   title: About the ECCS Storage Management System
 ---
 
-import InPreparation from "@components/en/InPreparation.mdx";
+## Overview
+{:#introduction}
 
-<InPreparation />
+Google Workspace for Education (ECCS Cloud Email (...@g.ecc.u-tokyo.ac.jp)), provided by the Information Technology Center, has until now offered unlimited storage free of charge. However, due to [changes to Google's services](https://blog.google/outreach-initiatives/education/google-workspace-for-education/), users whose total storage usage (including Gmail, Google Drive, and other services) exceeds a certain limit will be required to pay a storage usage fee starting this academic year.
+
+Users whose combined storage usage in "**My Drive**" and "**Shared Drives**" for which they are the representative (see "[About 'My Drive' and 'Shared Drives'](#mydrive-and-shareddrives)") has not reached 125 GB can continue to use the service free of charge. For more details, see "[Relationship Between Storage Limits and Drive Capacity](#storage-limit-and-drive-limit)". Please note that even users who use the service free of charge may need to complete certain procedures to use Shared Drives, as outlined in the following paragraph.
+
+If you use storage exceeding a certain limit or become the representative of a "Shared Drive", you must complete the necessary procedures through the "[ECCS Storage Management System](https://storage-mgt.ecc.u-tokyo.ac.jp/)". If you use storage exceeding a certain limit, you will be required to pay a usage fee. For example, students who do not have their own budget can have their academic supervisors or other individuals with a budget pay the usage fee on their behalf as the "Person Responsible for Paying Usage Fees". Each "Shared Drive" must have one designated representative. Please note that "Shared Drives" without a representative will eventually be subject to deletion.
+
+In the following sections, we will explain the procedures for both existing users of Google Workspace services (mainly Google Drive and other services affected by storage capacity limits) and new users, categorizing the actions they wish to take into [Action Required] and [Procedure Changed].
+
+* 【Action Required】
+  * The specifications for the following items have changed. You may need to take action to continue using these services. For the detailed schedule of these changes, please refer to [this page](/en/eccs/).
+    * Storage capacity limits for My Drive
+    * Representative designation and storage capacity limits for Shared Drives
+* 【Procedure Changes】
+  * The procedures for the following items have been added or changed. No immediate action is required, but you may need to follow these procedures in the future.
+    * Adjusting storage capacity for Shared Drives and My Drive
+    * Creating Shared Drives
+
+### About "My Drive" and "Shared Drives"
+{:#mydrive-and-shareddrives}
+
+There are two types of Google Drive storage available to users: "My Drive" and "Shared Drives".
+
+* **My Drive**: This is a drive owned by an individual user and is displayed on the [Google Drive homepage](https://drive.google.com/). If you are unfamiliar with the terms "My Drive" and "Shared Drives", you are probably using only My Drive. My Drive is owned by a specific user, and when that user's account expires, the files and other data stored in the drive will also be deleted.
+* **Shared Drives**: Shared Drives belong to the organization (the University of Tokyo) and are not deleted when a specific user's account expires. You can view a list of Shared Drives you have access to by selecting "[Shared drives](https://drive.google.com/drive/u/0/shared-drives)" from the menu on the left side of Google Drive. Please note that Shared Drives created under Google Workspace services other than ECCS Cloud Email (`...@g.ecc.u-tokyo.ac.jp`), such as those independently contracted by graduate schools or laboratories within the University, cannot be managed through this system. To confirm that a Shared Drive belongs to ECCS Cloud Email, open the Shared Drive in Google Drive and select "Details" (if you are accessing it through a web browser, click the "ⓘ" button in the upper right corner). Then, check that the "Owner" under "Drive details" is "東京大学ECCSクラウドメール" (The University of Tokyo ECCS Cloud Email).
+
+### About the Manual
+{:#user-manual}
+
+For instructions on how to use the system, please refer to the [ECCS Storage Management System Quick Manual](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/edit?usp=drive_link) (「ストレージ管理システム簡易マニュアル」, in Japanese only). This manual is accessible only within the University, and sign-in with an ECCS Cloud Email account is required.
+
+### Schedule
+{:#schedule}
+
+Since October 2023, Shared Drives without a representative have been made read-only (their storage capacity is displayed as 0). In addition, Shared Drives without a representative and Shared Drives that have exceeded their storage capacity limits for an extended period will be deleted. Specific dates will be posted here once they are determined, but users of the affected Shared Drives should **take action immediately without waiting for the dates to be announced**.
+
+For the detailed schedule, please refer to [this page](/en/eccs/).
+
+## Terminology
+{:#terminology}
+
+### Highest-Level User of a Shared Drive
+{:#shared-drive-admin}
+
+* A user with the highest level of access to a Shared Drive (a Manager, or a Content manager if there is no Manager, or a Contributor if there is neither a Manager nor a Content manager).
+
+### Representative
+{:#representative}
+
+* A representative can manage the storage capacity settings of a Shared Drive. However, if the Shared Drive's storage usage exceeds a certain limit, the available storage capacity of the representative's My Drive will be reduced.
+* A representative is a role assigned to a user in the ECCS Storage Management System for managing a Shared Drive. Only the highest-level user of a Shared Drive can become its representative.
+* This role does not exist in Google Drive itself. It is a nominal role that exists only within the ECCS Storage Management System.
+
+### Person Responsible for Paying Usage Fees
+{:#fee-responsible-user}
+
+* A Person Responsible for Paying Usage Fees is a user who can pay the usage fees corresponding to the additional storage limit allocated per academic year.
+* To become a Person Responsible for Paying Usage Fees, a user must be a faculty or staff member whose status code registered with their UTokyo Account indicates that they have a budget and who is eligible to complete the "Usage Fee Payment Information Registration" procedure.
+* For more details, please refer to the [Quick Manual: Registering Usage Fee Payment Information](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.qfjcj5ui2yhg) (「利用負担金支払い情報登録」, in Japanese only).
+
+### Storage Limit
+{:#storage-limit}
+
+* This is a value assigned to each user in the ECCS Storage Management System.
+* It determines the actual storage capacity available for use, as explained in "[Relationship Between Storage Limits and Drive Capacity](#storage-limit-and-drive-limit)".
+
+### My Drive / Shared Drive Capacity
+{:#mydrive-shareddrive}
+
+* The storage capacity set through this system can be checked in the Google Drive web application.
+* My Drive capacity is a value that can be checked as follows.
+  * You can check the storage capacity and usage of My Drive on the [Google Drive homepage](https://drive.google.com/).
+  ![](./storage1.png)
+* You cannot store data exceeding the capacity of My Drive.
+  * When storage usage reaches or exceeds the capacity, you will no longer be able to write files to or add files to My Drive.
+  * My Drive capacity is determined according to the method explained in "[Relationship Between Storage Limits and Drive Capacity](#storage-limit-and-drive-limit)".
+* Shared Drive capacity is a value that can be checked as follows.
+  * To check the storage capacity and usage of a Shared Drive, open the Shared Drive you want to check from the [list of shared drives in Google Drive](https://drive.google.com/drive/u/0/shared-drives) and click "Details" (the "ⓘ" icon) on the right.
+  ![](./shared_drive_size1.png)
+* You cannot store data exceeding the capacity of a Shared Drive.
+  * When storage usage reaches or exceeds the capacity, you will no longer be able to write files to or add files to the Shared Drive.
+* Shared Drive capacity can be set in the ECCS Storage Management System (see "[For Users Who Want to Increase or Decrease Shared Drive Capacity](#Operation-change-shareddrive-limit)").
+
+## Relationship between the Storage Limit and Drive Capacity
+{:#storage-limit-and-drive-limit}
+
+"Shared drives you manage" refers to shared drives for which you are designated as the highest-ranking user. The following sections explain the relationship between the storage limit and drive capacity, depending on whether or not you manage any shared drives.
+
+### If you do not manage any shared drives
+{:#no-representative-shareddrive}
+
+* Your My Drive capacity is set to the storage limit itself. In other words:
+  * `{My Drive capacity} = {Storage limit}`
+* To increase your My Drive capacity, you need to [increase your storage limit](#how-to-increase-storage-limit).
+
+### If you manage shared drives
+{:#has-representative-shareddrive}
+
+* Your My Drive capacity is set to the storage limit minus the total capacity of the shared drives for which you are the representative. In other words:
+  * `{My Drive capacity} = {Storage limit} - {Total capacity of shared drives for which you are the representative}`
+  * However, since only certain values can be set for My Drive capacity, the calculated value is rounded up to the nearest available value.
+* Therefore, you can increase your My Drive capacity in the following ways:
+  * Increase your storage limit.
+  * Reduce the capacity of the shared drives for which you are the representative.
+  * Change the representative of the shared drives for which you are the representative.
+  * Delete the shared drives for which you are the representative.
+* However, you cannot perform any operation that would reduce your My Drive capacity below 5 GB or your current My Drive usage.
+
+## Procedures
+{:#procedure}
+
+The following sections explain the procedures according to what you want to do. Please note that the Quick Manual referred to below is available in Japanese only.
+
+### If you manage shared drives [Action Required]
+{:#ActionNeeded-has-representative-shareddrive}
+
+1. Check who the representative is. See the [Quick Manual: Viewing the List of Shared Drives](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.z9qh74svrr85) (「共有ドライブの一覧表示」, in Japanese only).
+2. Set yourself as the representative:
+   - Check whether your My Drive capacity will be sufficient after the operation. If you cannot secure sufficient My Drive capacity, increase your storage limit. See the [Quick Manual: Increasing the Storage Limit for Yourself and Already Registered Users](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.p93jfxdjykjk) (「自分および，追加登録済みのユーザへのストレージ制限値追加」, in Japanese only).
+   - Set yourself as the representative. See the [Quick Manual: Becoming the Representative of a Shared Drive](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.8odxz0wha1ko) (「共有ドライブの代表権取得」, in Japanese only).
+   - If the storage usage exceeds or is likely to exceed the shared drive capacity, see "[If you want to increase or decrease your shared drive capacity](#Operation-change-shareddrive-limit)".
+
+<details>
+  <summary>Troubleshooting: You cannot find a shared drive for which you should be the representative</summary>
+
+  If the shared drive does not appear in the Storage Management System, it was created in a Google Workspace environment other than ECCS Cloud Email. No action is required.
+</details>
+<details>
+  <summary>Troubleshooting: The operation fails</summary>
+
+  If a Google Group you belong to is assigned the Manager role for the shared drive, but your individual account is not, [assign the Manager role to your individual account](https://support.google.com/a/users/answer/9310249?hl=en) and try again.
+</details>
+
+### If you have exceeded your My Drive capacity [Action Required]
+{:#ActionNeeded-is-over-the-limit}
+
+Increase your storage limit. See the [Quick Manual: Increasing the Storage Limit](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.ll8bizws2imm) (「ストレージ制限値追加」, in Japanese only).
+
+### If you want to increase or decrease your My Drive capacity [Change in Procedure]
+{:#Operation-is-over-the-limit}
+
+* When increasing your My Drive capacity, check whether the new capacity will be sufficient.
+  * To increase your storage limit, see the [Quick Manual: Increasing the Storage Limit](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.ll8bizws2imm) (「ストレージ制限値追加」, in Japanese only).
+* When decreasing your My Drive capacity, make sure that your My Drive capacity after the reduction does not exceed your current storage limit.
+  * To decrease your storage limit, see the [Quick Manual: Increasing the Storage Limit](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.ll8bizws2imm) (「ストレージ制限値追加」, in Japanese only).
+* Allow approximately one hour for the change in capacity to take effect.
+  * Although Google does not specify exactly how long it takes for changes to Google Drive storage limits to take effect, the process may take several tens of minutes. See "[Step 4: Set storage limits](https://support.google.com/a/answer/12033430?hl=en)" in Google's documentation.
+
+### If you want to create a new shared drive in ECCS Cloud Email [Change in Procedure]
+{:#Operation-make-new-shareddrive}
+
+1. Check whether your My Drive capacity will be sufficient after the operation. See "[My Drive and Shared Drive Capacity](#mydrive-shareddrive)".
+   - If your My Drive capacity will not be sufficient, increase your storage limit. See the [Quick Manual: Increasing the Storage Limit](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.ll8bizws2imm) (「ストレージ制限値追加」, in Japanese only).
+2. Create a new shared drive. See the [Quick Manual: Creating a Shared Drive](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.xz0qfx6mnucx) (「共有ドライブの作成」, in Japanese only).
+
+### If you want to increase or decrease your shared drive capacity [Change in Procedure]
+{:#Operation-change-shareddrive-limit}
+
+- When increasing your shared drive capacity, check whether your My Drive capacity will be sufficient after the operation.
+  - If your My Drive capacity will not be sufficient, increase your storage limit. See the [Quick Manual: Increasing the Storage Limit](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.ll8bizws2imm) (「ストレージ制限値追加」, in Japanese only).
+- When decreasing your shared drive capacity, make sure that the new capacity does not exceed the current storage usage of the shared drive.
+  - Set the shared drive capacity. See the [Quick Manual: Changing the Capacity of a Shared Drive](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.oksofpmfc5xp) (「共有ドライブの容量変更」, in Japanese only).
+- Allow approximately one hour for the change in capacity to take effect.
+  - Although Google does not specify exactly how long it takes for changes to Google Drive storage limits to take effect, the process may take several tens of minutes. See "[4. Set storage limits](https://knowledge.workspace.google.com/admin/getting-started/editions/set-storage-limits?visit_id=639303229034823973-3003847815&rd=1)" in Google's documentation.
+
+### If you want to change the representative of a shared drive [Change in Procedure]
+{:#Operation-change-shareddrive-representative}
+
+#### If you want to become the representative yourself
+{:#Operation-change-shareddrive-representative-yourself}
+
+1. Check whether your My Drive capacity will be sufficient after the operation.
+   - If your My Drive capacity will not be sufficient, increase your storage limit. See the [Quick Manual: Increasing the Storage Limit](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.ll8bizws2imm) (「ストレージ制限値追加」, in Japanese only).
+2. Set yourself as the representative. See the [Quick Manual: Becoming the Representative of a Shared Drive](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.8odxz0wha1ko) (「共有ドライブの代表権取得」, in Japanese only).
+
+<details>
+  <summary>Troubleshooting: You cannot find a shared drive for which you should be the representative</summary>
+
+  If the shared drive does not appear in the Storage Management System, it was created in a Google Workspace environment other than ECCS Cloud Email. No action is required.
+</details>
+<details>
+  <summary>Troubleshooting: The operation fails</summary>
+
+  If a Google Group you belong to is assigned the Manager role for the shared drive, but your individual account is not, [assign the Manager role to your individual account](https://support.google.com/a/users/answer/9310249?hl=en) and try again.
+</details>
+
+#### If you want to designate someone else as the representative
+{:#Operation-change-shareddrive-representative-others}
+
+Due to system limitations, you cannot unilaterally designate someone else as the representative. The person you wish to designate must perform the operation themselves. Please direct them to the instructions in "If you want to become the representative yourself" above.
+
+### If you want to delete a shared drive
+{:#delete-shareddrive}
+
+1. First, delete all folders and files in the shared drive you want to delete.
+2. Select the shared drive and choose "Delete shared drive" from the "More actions" menu (the three vertical dots).
+   * It may take up to 24 hours for the change in your My Drive capacity to take effect.
+
+## How to increase your storage limit
+{:#how-to-increase-storage-limit}
+
+To increase your storage limit, you need to pay a usage fee. However, some users can pay the fee directly while others cannot. Please refer to the instructions applicable to you.
+
+The usage fee is JPY 3,000 per 100 GB per year. You can increase the default storage limit (125 GB) in increments of 100 GB. The fee is calculated based on the number of additional 100 GB units, not on actual storage usage. The fee is calculated and billed on an annual basis. The calculation is based on the period from April to December, and billing is processed in early February. Specifically, the number of additional storage units is calculated each month, and the fee is generally determined based on the amount at the end of the month in which the number of units is highest.
+
+### If you are a faculty or staff member with a budget
+{:#if-you-are-with-a-budget}
+
+* See the [Quick Manual: Registering Usage Fee Payment Information](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.qfjcj5ui2yhg) (「利用負担金支払い情報登録」, in Japanese only).
+* See the [Quick Manual: Increasing the Storage Limit for Yourself and Already Registered Users](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.p93jfxdjykjk) (「自分および，追加登録済みのユーザへのストレージ制限値追加」, in Japanese only).
+
+### If you are not a faculty or staff member with a budget (including students)
+{:#if-you-are-not-with-a-budget}
+
+* Ask a faculty or staff member with a budget to take responsibility for paying your usage fee.
+* Ask that faculty or staff member to perform the following procedures:
+  * See the [Quick Manual: Registering Usage Fee Payment Information](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.qfjcj5ui2yhg) (「利用負担金支払い情報登録」, in Japanese only).
+  * See the [Quick Manual: Registering Additional Users](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.6uw9ygh358z3) (「他ユーザの追加登録」, in Japanese only).
+  * See the [Quick Manual: Increasing the Storage Limit for Yourself and Already Registered Users](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/#heading=h.p93jfxdjykjk) (「自分および，追加登録済みのユーザへのストレージ制限値追加」, in Japanese only).
+
+<details>
+  <summary>Troubleshooting: The "Register Usage Fee Payment Information" tab does not appear even though you are a faculty or staff member with a budget</summary>
+
+  Newly established employment categories may not yet be included in the list. Please contact the [utelecon Support Desk](/en/support/).
+</details>
+
+## Q&A
+{:#QaA}
+
+### Q: I am a student. Can multiple faculty or staff members share the cost of increasing my storage limit (e.g., have faculty member A add 400 GB and faculty member B add 100 GB, for a total increase of 500 GB and a storage limit of 625 GB)?
+A: This is not possible due to system limitations.
+
+### Q: I would like to migrate to another cloud service because of the storage limits. What other services are available?
+A: For publishing research data, the [mdx: a platform for building data-empowered society](https://mdx.jp/en/) may be an option. For storing unpublished computational results and similar data, the [supercomputer systems](https://www.cc.u-tokyo.ac.jp/en/supercomputer/) may be an option. If you have a budget, cloud services such as Dropbox and Box are also available.
+
+### Q: How can I create a local backup of my data before reducing my storage limit?
+A: Please refer to "[Backing Up ECCS Cloud Email Data](/en/google/misc/backup/)". If you have a large amount of data, creating and downloading the exported data may take some time.
+
+### Q: I moved files to the trash to free up storage space, but the storage usage displayed in Google Drive has not decreased.
+A: Simply moving files to the trash in Google Drive does not reduce your storage usage (see "[Manage your storage in Drive, Gmail & Photos](https://support.google.com/drive/answer/6374270?hl=en)"). Files in the trash are automatically deleted after 30 days. However, if you want to free up storage space, select "Empty trash". Please note that it may take some time for the changes to be reflected after you empty the trash.
+
+### Q: A shared drive I use does not appear in the list of shared drives.
+A: Shared drives that do not appear in the list may have been created in a Google Workspace environment other than ECCS Cloud Email. To check whether your shared drive belongs to ECCS Cloud Email, follow the instructions in "[Overview > About My Drive and Shared Drives](#mydrive-and-shareddrives)".
+
+### Q: The value displayed under "Usage" in the list of shared drives differs considerably from the actual usage.
+A: As of July 2023, no API was available for retrieving the storage usage of shared drives. Therefore, the Storage Management System runs a batch process twice a week to generate a list of files in each shared drive and calculate its storage usage. The displayed storage usage may differ from the actual usage because the storage usage of certain file types cannot be calculated accurately and the displayed data may be up to four days old. In addition, the batch process cannot retrieve the storage usage of shared drives whose managers are assigned through Google Groups. For these shared drives, the usage is displayed as 0 GB. Please use the value displayed under "Usage" on this screen only as a reference. To check the accurate value, open the shared drive in Google Drive and select "Details" (if you are accessing Google Drive through a web browser, click the "ⓘ" button in the upper-right corner). The storage usage is displayed as "Storage used" under "Drive details".
+
+### Q: The representative of a shared drive has graduated or left the University without changing the representative. What should I do?
+A: The shared drive will no longer have a representative. If a shared drive remains without a representative, it will be deleted after a certain period of time. However, a manager of the shared drive can designate themselves as the representative, allowing for an easy transfer of the representative role. For instructions on becoming the representative, see the [Quick Manual: Becoming the Representative of a Shared Drive](https://docs.google.com/document/d/1jnZv6sKALEXvui12y-KSTvYsu0XxG4U12q5RCD5oYB8/edit#heading=h.8odxz0wha1ko) (「共有ドライブの代表権取得」, in Japanese only).
