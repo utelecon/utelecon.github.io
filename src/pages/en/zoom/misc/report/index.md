@@ -1,10 +1,10 @@
 ---
 title: Managing Attendance Using Zoom Reports
-breadcrumb:
-  title: Managing Attendance
-  parent: ../..
 redirect_from:
   - /en/zoom/how/faculty_members/attendance
+breadcrumb:
+  title: Managing Attendance
+  parent: /en/zoom/
 ---
 
 The Zoom "**Reports**" feature allows the host to obtain a list (report) of meeting participants, including their names, email addresses, join times, and leave times. You can use this feature to manage the attendance of participants.
