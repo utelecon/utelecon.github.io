@@ -34,7 +34,7 @@ The following section outlines the procedures for creating shared drives and sha
 
 ### Creating Shared drives
 
-With ECCS Cloud Email, you can create shared drives using the “ECCS Storage Management System”, instead of doing it on the interface of Google Drive. For more details, please refer to “[ECCS Storage Management System](/google/drive/storage/)”.
+With ECCS Cloud Email, you can create shared drives using the “ECCS Storage Management System”, instead of doing it on the interface of Google Drive. For more details, please refer to “[ECCS Storage Management System](/en/google/drive/storage/)”.
 
 ### Add and manage members of a shared drive
 
