@@ -39,7 +39,7 @@ Markdownファイルのフロントマターにかける設定は以下の通り
   - `name`：著者名．任意．
 - `breadcrumb`：ページ上部のパンくずリストを定義する．詳しくは[後述](#パンくずリストの表示)．
 - `redirect_from`・`redirect_to`：リダイレクトの設定．詳しくは[後述](#redirect_from--redirect_to)．
-- `ogpImage`: ページに任意のOGP画像を設定する. 詳しくは[後述](#任意のOGP画像を設定する)
+- `ogpImage`: ページに任意のOGP画像を設定する. 詳しくは[後述](#ページごとに任意のOGP画像を設定する)
 
 ## Scripts
 
