@@ -2,6 +2,8 @@
 import { SEO as AstroSEO, type Props as SEOProps } from "astro-seo";
 import type { MarkdownHeading } from "astro";
 import type { Lang } from "@components/types";
+import { existsSync } from "node:fs";
+import { resolve } from "node:path";
 
 interface Props {
   title?: string;
@@ -54,6 +56,16 @@ const defaultOgpImagePath = {
   en: "/assets/images/ogp_en.png",
   ja: "/assets/images/ogp.png",
 }[lang];
+
+if (ogpImage) {
+  const publicFilePath = resolve("public", `.${ogpImage}`);
+
+  if (!existsSync(publicFilePath)) {
+    throw new Error(
+      `指定されたOGP画像ファイルが存在しません．: ${publicFilePath}`,
+    );
+  }
+}
 
 const ogpImagePath = ogpImage ?? defaultOgpImagePath;
 
