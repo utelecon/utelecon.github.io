@@ -2,6 +2,7 @@
 title: Set Video Visibility on YouTube
 breadcrumb:
   title: Setting the Video Visibility
+  parent: ../../
 ---
 
 This page explains how to configure the visibility of videos uploaded to YouTube, with particular focus on how to **restrict viewing to students and faculties of the University of Tokyo.**．
