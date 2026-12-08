@@ -1,0 +1,13 @@
+---
+import { getCollection, render } from "astro:content";
+
+const announcementBanners = await getCollection("announcementBanners");
+const filtered = announcementBanners.filter((announcementBanner) =>
+  announcementBanner.data.pattern.test(Astro.url.pathname),
+);
+---
+
+{filtered.map(async (announcementBanner) => {
+  const { Content } = await render(announcementBanner);
+  return <Content />;
+})}
