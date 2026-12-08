@@ -18,11 +18,11 @@ This section explains how to view a report that lists information about meeting 
 1. Open [Zoom's Reports page](https://u-tokyo-ac-jp.zoom.us/account/report?isPersonal=true#/usageReports) in your web browser.
 1. Click "Meeting and webinar history".
    ![](ReportFirststep.png){:.medium}
-1. Find the meeting for which you want to obtain a report. Set the "From" and "To" dates so that the date of the target meeting falls within the range, and click "Search". Only the meetings held within the specified period will be displayed.
+1. Find the meeting for which you want to obtain a report. Set the "From" and "To" dates so that the date of the target meeting falls within the range and click "Search". Only the meetings held within the specified period will be displayed.
    ![](ReportShowlist.png){:.medium}
 1. Click the number displayed in the "Participants" column.
    ![](ReportSelectmeeting.png){:.medium}
-1. The names of the participants, their join times, leave times, and durations will be displayed, as well as their email addresses if they signed in to their Zoom accounts.
+1. The names of the participants, their join times, leave times, and durations will be displayed, as well as their email addresses if they signed in with their Zoom accounts.
    ![](ReportReport.png){:.medium}
 
 Note: You cannot obtain reports for meetings in which you were a co-host or an alternative host.
@@ -37,7 +37,7 @@ This section explains how to download the contents of a report as a CSV file.
 1. Click "Export".
 1. A CSV file containing the contents of the report will be downloaded.
 
-## When a Participant's Record Drops Out During a Meeting
+## What to Do if a Participant's Record Is Lost During a Meeting
 
 This section explains what to do when a participant's attendance record drops out partway through a meeting in the report, even though the participant did not intend to leave.
 
