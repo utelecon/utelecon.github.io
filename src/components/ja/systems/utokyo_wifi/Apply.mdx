@@ -40,9 +40,8 @@ import ApplyHelpEmail from "./ApplyHelpEmail.mdx";
      <HelpHaveNoAccess system="UTokyo Wi-Fi" type="details" />
      <ApplyHelpJouhouSecurity type="details" />
    </If>
-1. 「新規申請」ボタンを押してください．
-   - この時点ではまだ申請は行われていません．引き続き下の案内に従って申請を行ってください．
-1. 表示された画面で，「通知用メールアドレス」欄にメールアドレスが記載されている場合，そのメールアドレスが正しいか確認してください．空白の場合もありますが，ECCSクラウドメールに届いたメッセージを確認できる場合は次の手順に進んでください．
+1. 「新規申請」ボタンを押すと，申請画面に進みます．
+1. 表示された画面で，「通知用メールアドレス」欄のメールアドレスが正しいか確認してください．空白の場合もありますが，ECCSクラウドメールに届いたメッセージを確認できる場合は次の手順に進んでください．
    - UTokyo Wi-FiアカウントのユーザーID・パスワードは，[ECCSクラウドメール](/google/)およびこの「通知用メールアドレス」に宛てて通知されます．初めてUTokyo Wi-Fiアカウントを作成する場合など，条件によってはこの表示が空白になってしまうこともありますが，通知は問題なく行われます．空白の場合は，UTokyo Wi-FiアカウントのユーザーID・パスワードは，[ECCSクラウドメール](/google/)および[UTokyo Account利用者情報確認サイト](https://login.adm.u-tokyo.ac.jp/my/)の連絡先メールアドレスに宛てて通知されます．
      <details>
        <summary>通知用メールアドレスを変更したい場合</summary>
@@ -67,7 +66,6 @@ import ApplyHelpEmail from "./ApplyHelpEmail.mdx";
 <If cond={props.inlineHelp}>
   <Support lang="ja" show={props.support} />
   <Help lang="ja" support={props.support} slot="else">
-    - <HelpHaveNoAccess system="UTokyo Wi-Fi" type="default" />
     - <ApplyHelpJouhouSecurity type="default" />
     - <ApplyHelpEmail type="default" />
   </Help>
