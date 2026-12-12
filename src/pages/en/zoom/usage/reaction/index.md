@@ -49,19 +49,19 @@ The following reactions are available in Zoom.
 3. Choose the reaction you want from the menu displayed above the toolbar.
 ![](./zoom_each_reaction_button_mobile_details.png)
 
-## [For participants] How to remove the Reactions
+## [For participants] How to remove the reactions
 You can remove a reaction by clicking the currently displayed reaction button (e.g., “Lower hand”) located above the toolbar at the bottom of the screen.
 ![](./zoom_reaction_putting_down_hand.png)  
 Effects and emojis cannot be removed manually, whereas Non-verbal feedback, Raise hand, and Be right back can be cleared by clicking the active reaction button again.
 
-## [For all] How to Check the Reactions
+## [For all] How to check the reactions
 Select “Participants” from the toolbar at the bottom of the screen, and the reaction will be displayed next to the participant’s name in the list.
 ![](./zoom_reaction_list.png)  
 It will also appear in the upper left corner of each participant’s video.
 ![](./zoom_reaction_video.png)
 
-## [For hosts] More Detailed Information
-### Managing the Reaction as hosts
+## [For hosts] More detailed information
+### Managing the reaction as hosts
 - Hosts can remove the reaction of specific participants or of all participants at once.
   - If a participant uses the “Raise hand”, you can lower their hand by selecting “Participants” from the toolbar at the bottom of the screen, hovering over their name and clicking “Lower hand”.
   ![](./zoom_host_lower_hands.png)
@@ -70,7 +70,7 @@ It will also appear in the upper left corner of each participant’s video.
 - The number next to each reaction icon shows how many participants have clicked on that icon.
   ![](./zoom_reaction_number.png)
 
-### Enabling Reactions in Hosted Meetings
+### Enabling reactions in hosted meetings
 - In meetings that you host, you can choose whether or not to enable the “Emoji” among the reactions. By default, it is enabled.
 - You can select the types of emojis from either “All emojis” or “Selected emojis”. If you choose “Selected emojis”, the participants will be able to express their reactions using only the six standard emojis.
 - How to enable:
@@ -82,7 +82,7 @@ It will also appear in the upper left corner of each participant’s video.
   ![](./zoom_reaction_activate_from_browser.png)
 
 ## [For participants] More detailed information
-### Setting of the Skin Tone for Reactions
+### Setting of the skin tone for reactions
 You can set the skin tone you prefer for your Reactions in Zoom.
 
 #### On PC
@@ -93,11 +93,11 @@ You can set the skin tone you prefer for your Reactions in Zoom.
 #### On smartphones or tablets
 1. Open the Zoom app.
 2. Tap the setting icon and then select “Meetings”.
-3. Select your preferred skin tone from the “Reaction skin Tone”.
+3. Select your preferred skin tone from the “Reaction skin tone”.
 
-### Hand Gesture Recognition Feature
-- In Zoom, there is a feature that recognizes when a participant makes a hand gesture continuously for more than a certain amount of time and then automatically displays the reactions of “Raise hand”, “Lower hand” and “Yes” (👍).
-- Hand gesture recognition feature is available when you use the Zoom client on a computer, and you have enabled the hand gesture recognition feature and have your video turned on.
+### Hand gesture recognition feature
+- In Zoom, there is a feature that recognizes when a participant makes a hand gesture continuously for more than a certain amount of time and then automatically triggers reactions such as “Raise hand”, “Lower hand” and “Yes” (👍).
+- The hand gesture recognition feature is available when you use the Zoom client on a computer, and you have enabled the hand gesture recognition feature and have your video turned on.
 - Each participant can enable it as follows.
   - Click the upward arrow (^) button at the top right of "React" in the bottom toolbar, and select "Reaction settings".
   ![](./zoom_reaction_activate_gesture_from_lower_belt.png)
