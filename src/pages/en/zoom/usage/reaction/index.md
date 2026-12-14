@@ -16,20 +16,20 @@ The following reactions are available in Zoom.
 ![](./zoom_each_reaction_button_pc_number.png)
 
 ### ①Effect
-- This feature allows you to display animated emojis and stickers on your video panel during a meeting.
-- It is available when your video is turned on, helping to liven up the session as multiple stickers float upward from the bottom, or as identical emojis overlap and grow larger.
+- This feature lets you display animated emojis and stickers on your video pane during a meeting.
+- It is available when your video is on, helping liven up the session with multiple stickers floating up from the bottom or identical emojis overlapping and growing larger.
 
 ### ②Emoji
-- Emojis are used for expressing feelings such as “Funny” or “Happy”.
+- Emojis are used to express feelings such as “Amazing” or “Happy”.
 - Since emojis disappear automatically 10 seconds after they appear, they are well suited to quick, real-time responses.
 - Participants can easily send reactions to enliven the atmosphere without using video or chat.
 
 ### ③Non-verbal feedback
-- This is used to provide feedback to speakers, such as “Yes”, “No”, “Slow down”, “Speed up” and "I'm away".
+- This is used to provide feedback to speakers, such as “Yes”, “No”, “Slow down”, “Speed up”, and "I'm away".
 
 ### ④Raise hand
 - This is used as an alternative to physically raising your hand in the face-to-face classroom.
-- Similar to actually raising your hand in a face-to-face classroom, you can check to see if there is someone who wants to ask a question, or simply ask if people understood your explanation, etc.
+- Just as you would raise your hand in a face-to-face classroom, you can use this feature to see if anyone has a question or to check whether everyone understood your explanation.
 
 ### ⑤Be right back
 - This feature lets you notify other participants when you need to step away briefly during a meeting.
@@ -52,7 +52,7 @@ The following reactions are available in Zoom.
 ## [For participants] How to remove the reactions
 You can remove a reaction by clicking the currently displayed reaction button (e.g., “Lower hand”) located above the toolbar at the bottom of the screen.
 ![](./zoom_reaction_putting_down_hand.png)  
-Effects and emojis cannot be removed manually, whereas Non-verbal feedback, Raise hand, and Be right back can be cleared by clicking the active reaction button again.
+You can remove Non-verbal feedback, Raise hand, and Be right back by clicking the active reaction button again, but you cannot remove Effects and emojis manually.
 
 ## [For all] How to check the reactions
 Select “Participants” from the toolbar at the bottom of the screen, and the reaction will be displayed next to the participant’s name in the list.
@@ -62,10 +62,10 @@ It will also appear in the upper left corner of each participant’s video.
 
 ## [For hosts] More detailed information
 ### Managing the reaction as hosts
-- Hosts can remove the reaction of specific participants or of all participants at once.
-  - If a participant uses the “Raise hand”, you can lower their hand by selecting “Participants” from the toolbar at the bottom of the screen, hovering over their name and clicking “Lower hand”.
+- Hosts can remove reactions from specific participants or from all participants at once.
+  - If a participant raises their hand, you can lower their hand by selecting “Participants” from the toolbar at the bottom of the screen, hovering over their name, and clicking “Lower hand”.
   ![](./zoom_host_lower_hands.png)
-  - To clear all participants' reactions at once, click "Participants", "More", and then "Clear all feedback".
+  - To clear all reactions from participants at once, click "Participants", "More", and then "Clear all feedback".
   ![](./zoom_host_delete_feedback.png)
 - The number next to each reaction icon shows how many participants have clicked on that icon.
   ![](./zoom_reaction_number.png)
@@ -83,7 +83,7 @@ It will also appear in the upper left corner of each participant’s video.
 
 ## [For participants] More detailed information
 ### Setting of the skin tone for reactions
-You can set the skin tone you prefer for your Reactions in Zoom.
+You can set the skin tone you prefer for your reactions in Zoom.
 
 #### On PC
 1. Sign in to Zoom following the steps of “[Signing in from the Zoom App](./../../signin/#app)”.
