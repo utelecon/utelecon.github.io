@@ -1,16 +1,6 @@
-//ウェブで記事を書くためのCodespaces
 {
   "name": "utelecon",
-
   "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
-
-  "features": {
-    "ghcr.io/devcontainers/features/git:1": {
-      "version": "latest",
-      "ppa": "false"
-    }
-  },
-
   "customizations": {
     "vscode": {
       "extensions": [
@@ -21,7 +11,7 @@
         "shd101wyy.markdown-preview-enhanced",
         "streetsidesoftware.code-spell-checker"
       ],
-      "settings":{
+      "settings": {
         "cSpell.ignoreWords": [
           "eccs",
           "ECCS",
@@ -37,17 +27,14 @@
       }
     }
   },
-
-  "forwardPorts": [4321],
-
+  "forwardPorts": [
+    4321
+  ],
   "portsAttributes": {
     "4321": {
       "label": "Astro Preview",
       "onAutoForward": "notify"
     }
   },
-
   "postCreateCommand": "npm ci",
-
-  "remoteUser": "node"
 }

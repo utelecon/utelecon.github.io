@@ -50,6 +50,14 @@ Markdownファイルのフロントマターにかける設定は以下の通り
 - `npm run broken-link`：サイト内リンクで壊れているものをすべて標準出力する．
   - `dist`以下のHTMLファイルを読むため，あらかじめ`npm run build`してから実行する．
 
+## CodeSpaces
+
+自力でローカルの環境構築を行うことが難しい場合は，リポジトリ上の設定ファイルを利用してローカルのVS Codeで作業したり，Web上のGithub Codespacesを利用したりすることができます．
+
+以下のボタンから，Github Codespacesを利用できます．初期設定では、ブランチは`master`になっています．Codespacesが起動したのちに，自分の作業ブランチに切り替えて使用してください．
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/utelecon/utelecon.github.io/tree/master)
+
 ## Navigation
 
 utelecon のナビゲーションは原則として，パス構造をもとにした木構造に基づきます．サイト全体のナビゲーションには主に以下の4つがあります：
