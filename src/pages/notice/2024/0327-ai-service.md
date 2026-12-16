@@ -14,7 +14,7 @@ title: 当面の全学構成員向け生成AIサービス提供方針につい�
 
 ※[アンケートの結果はこちらのページをご覧ください](/notice/2024/04-aichat-survey-result/)．
 
-- 全学構成員向けの生成AIサービスは，当面，**[Microsoft Copilotによる生成AIチャットの提供](/notice/2024/03-microsoft-copilot/)を中心として位置付けます**．Microsoft社との既存の契約の下で提供されるクラウドサービスであり，大学の運用負担・費用負担が小さいためです．
+- 全学構成員向けの生成AIサービスは，当面，**[Microsoft Copilot Chat](/microsoft/copilot/)を中心として位置付けます**．Microsoft社との既存の契約の下で提供されるクラウドサービスであり，大学の運用負担・費用負担が小さいためです．
     - Microsoft社の「[商用データ保護を備えたMicrosoft Copilot](https://www.microsoft.com/ja-jp/bing/chat/enterprise/?form=MA13FV)」のページには，2024年3月現在，「将来的には、Copilot の商用データ保護を追加コストなしですべての Entra ID ユーザーに拡大することが私たちのビジョンです。」と記載されています．このことから，当面，サービス内容が縮小されたり追加の費用負担が必要となったりする可能性は低いと見込んでいます．
 - [UTokyo ARC](https://sites.google.com/g.ecc.u-tokyo.ac.jp/utokyoarc/home)や教職員向け[ITツール利活用コミュニティ](https://univtokyo.sharepoint.com/sites/utokyoportal/wiki/d/IT_Tool.aspx)といったコミュニティなど，学内で生成AIに関する**ノウハウが共有できる環境の整備**を続けます．
     - 現時点の生成AIを活用して成果を得るためには，生成AIが得意な領域・苦手な領域に関する知識や，入力文（プロンプト）の工夫など，一定のノウハウが必要な側面があることも否めません．こうしたノウハウを求めている方に情報が行き届くように努力します．

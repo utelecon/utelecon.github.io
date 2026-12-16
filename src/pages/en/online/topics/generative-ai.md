@@ -30,7 +30,7 @@ For these services, you can use the basic features equivalent to those of a paid
 For details on using these services with your UTokyo account, please see the following pages:
 
 - [The Use of Gemini with ECCS Cloud Email (in Japanese)](/google/gemini/)
-- [The Provision of Generative AI Chat via Microsoft Copilot (in Japanese)](/notice/2024/03-microsoft-copilot/) (March 1, 2024)
+- [Microsoft Copilot Chat (in Japanese)](/microsoft/copilot/)
 
 Please note that although we frequently receive inquiries about ChatGPT, there is no university-wide contract for it.
 
