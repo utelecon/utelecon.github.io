@@ -54,7 +54,7 @@
     "remark-cjk-friendly-gfm-strikethrough": "^1.2.3",
     "remark-parse": "^11.0.0",
     "sass": "^1.98.0",
-    "semver": "^7.7.4",
+    "semver": "^7.8.6",
     "to-vfile": "8.0.0",
     "unified": "11.0.5",
     "unist-util-remove": "^4.0.0",
