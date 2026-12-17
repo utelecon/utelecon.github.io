@@ -29,12 +29,12 @@ import ApplyHelpEmail from "./ApplyHelpEmail.mdx";
 1. <If cond={props.blockLink}>
    以下の「UTokyo Wi-Fiアカウントメニュー」にアクセスしてください．
      <Fragment slot="else">
-     「[UTokyo Wi-Fiアカウントメニュー](https://acm.wifi.adm.u-tokyo.ac.jp/secure/user_applies/index/1/)」にアクセスしてください．
+     「~~[UTokyo Wi-Fiアカウントメニュー](https://acm.wifi.adm.u-tokyo.ac.jp/secure/user_applies/index/1/)~~」にアクセスしてください．
      </Fragment>
    </If>
    - 既にUTokyo Accountにサインイン済みの場合を除き，UTokyo Accountのサインイン画面が表示されるので，サインインしてください．
    <If cond={props.blockLink}>
-     <b class="box center">[UTokyo Wi-Fiアカウントメニュー](https://acm.wifi.adm.u-tokyo.ac.jp/secure/user_applies/index/1/)</b>
+     <b class="box center">~~[UTokyo Wi-Fiアカウントメニュー](https://acm.wifi.adm.u-tokyo.ac.jp/secure/user_applies/index/1/)~~</b>
    </If>
    <If cond={props.inlineHelp}>
      <HelpHaveNoAccess system="UTokyo Wi-Fi" type="details" />
