@@ -1,36 +1,69 @@
 import If from "@components/utils/If.astro";
+import SigninBrowserSso from "./SigninBrowserSso.mdx";
 import Support from "@components/utils/Support.astro";
 import Help from "@components/utils/Help.astro";
 import SigninBrowserHelpExisting from "./SigninBrowserHelpExisting.mdx";
+import SigninAppHelpDomain from "./SigninAppHelpDomain.mdx";
 
 {/**
   * @typedef {object} Props
-  * @property {boolean} support
+  * @property {"intro" | "portal" | "sso"} [part] 省略時は両方の手順を小見出し付きで表示
+  * @property {boolean} [support]
   * @property {true} [inlineHelp]
   * @property {true} [big]
   */}
 
+<If cond={!props.part || props.part === "intro"}>
+
+Zoomには東京大学専用ページというものが存在し，これを用いることでサインインの手間を少し省けます．一方，オンライン授業のレコーディング視聴などでZoomのリンクが共有された場合には専用ページを経由しないため，後述の「[専用ページを用いない方法](#normal_method)」を参照してください．
+
+</If>
+
+<If cond={!props.part}>
+  <If cond={props.big}>
+    <h4 id="portal_method">東京大学専用ページからサインインする方法</h4>
+    <p slot="else"><strong id="portal_method">東京大学専用ページからサインインする方法</strong></p>
+  </If>
+</If>
+
+<If cond={!props.part || props.part === "portal"}>
+
 1. [東京大学専用のZoomのページ](https://u-tokyo-ac-jp.zoom.us/)にアクセスしてください．
 2. 「UTokyo Zoom」と書かれたページが表示されるので，そのページにある「Config」と書かれたボタンを押してください．
    <If cond={props.big}>
-     ![](./1.png){:.medium}
+     ![](./signin-browser-utokyo-portal.png){:.border .small .center}
    </If>
    <If cond={props.inlineHelp}>
      <SigninBrowserHelpExisting type="details" />
    </If>
 3. 既にUTokyo Accountにサインイン済みの場合を除き，UTokyo Accountのサインイン画面が表示されるので，サインインしてください．
    <If cond={props.big}>
-     ![](./2.png){:.medium}
+     ![](./signin-utokyo-account.png){:.border .small .center}
    </If>
-4. サインインが完了します．右上のアイコン（人のマーク，または設定した自分のアイコン）を押したときに，自分のUTokyo Accountとともに「ライセンス ユーザー」と表示されれば，OKです．
+4. サインインが完了します．右上のアイコン（人のマーク，または設定した自分のアイコン）を押したときに，自分のUTokyo Accountのメールアドレス（末尾が`@utac.u-tokyo.ac.jp`）が表示されていれば，正しくサインインできています．
    <If cond={props.big}>
-     ![](./license.png){:.medium}
+     ![](./signin-browser-profile.png){:.border .medium .center}
    </If>
+
+</If>
+
+<If cond={!props.part}>
+  <If cond={props.big}>
+    <h4 id="normal_method">専用ページを用いない方法</h4>
+    <p slot="else"><strong id="normal_method">専用ページを用いない方法</strong></p>
+  </If>
+</If>
+
+<If cond={!props.part || props.part === "sso"}>
+
+<SigninBrowserSso big={props.big} inlineHelp={props.inlineHelp} />
 
 <If cond={props.inlineHelp}>
   <Support lang="ja" show={props.support} />
   <Help lang="ja" support={props.support} slot="else">
     - <SigninBrowserHelpExisting type="oneline" />
+    - <SigninAppHelpDomain type="oneline" />
   </Help>
 </If>
 
+</If>
