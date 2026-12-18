@@ -11,6 +11,7 @@ This page is a translation of the Japanese original.
 <div style="text-align: right">
 <div>2024-12-09　Update of the Educational System Improvement WG</div>
 <div>2025-01-20　Report of the Faculty and Graduate School Education Committee</div>
+<div>2026-03-02　Update of the Educational System Improvement WG</div>
 <div>2026-12-14　Update of the Educational System Improvement WG</div>
 </div>
 
@@ -21,7 +22,7 @@ The following performance requirements are intended as a standard for students p
 ## Basic performance requirements
 
 - OS: Latest version of Windows or macOS (Windows 11 or macOS Golden Gate 27)
-- CPU: Equivalent to Intel Core 5 or Core Ultra 5 or higher, AMD Ryzen 7 or higher, Qualcomm Snapdragon X or higher, or Apple M5 or higher (If it is difficult to prepare a device that meets the requirements: Equivalent to the 13th Gen Intel Core i5 or higher, AMD Ryzen 5 or higher, or Apple A18Pro or higher)
+- CPU: Equivalent to Intel Core 5 or Core Ultra 5 or higher, AMD Ryzen 7 or higher, Qualcomm Snapdragon X or higher, or Apple M5 or higher (If it is difficult to prepare a device that meets the requirements: Equivalent to the 13th Gen Intel Core i5 or higher, AMD Ryzen 5 or higher, or Apple A18 Pro or higher)
 - Memory: 16GB or more (If it is difficult to prepare a device that meets the requirements: 8GB or more)
 - Storage: SSD 256GB or more
 - Network: Wireless LAN Wi-Fi 6 or higher (IEEE802.11ax or higher)
@@ -39,7 +40,6 @@ If your environment allows you to use a PC that meets the above performance requ
 
 Even if you use a PC or other device that you already own, please prepare it with reference to the performance requirements above.
 
-Please note that semiconductor prices, including memory prices, are expected to rise in the 2027 academic year. If you have difficulty obtaining a PC that meets the recommended requirements, you may also consider the CPU and memory specifications indicated in parentheses.
-However, please be aware that a PC meeting only these alternative specifications may not provide sufficient performance for coursework and other class-related tasks. In such cases, please consider replacing your PC sooner rather than later.
+Please note that semiconductor prices, including memory prices, are expected to rise in the 2027 academic year. If you have difficulty obtaining a PC that meets the recommended requirements, you may also consider the CPU and memory specifications indicated in parentheses. However, please be aware that a PC meeting only these alternative specifications may not provide sufficient performance for coursework and other class-related tasks. In such cases, please consider replacing your PC sooner rather than later.
 
 [^1]: Supports video output via USB.
