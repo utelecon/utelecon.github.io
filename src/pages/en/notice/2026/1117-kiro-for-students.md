@@ -64,9 +64,9 @@ Even after opting out, your content is still sent to AWS and may be stored for a
 
 Student verification can be done only once. Please make sure your information is correct.
 
-1. Sign up or sign in to Kiro (IDE / CLI / Web / Crew).
+1. Sign up or sign in to Kiro (IDE / CLI / Web / Crew). **Please create your account with your [ECCS Cloud Email](/en/google/) address (`@g.ecc.u-tokyo.ac.jp`)**.
 2. Open Settings, go to "Students," select The University of Tokyo, and click "verify."
-3. On the SheerID[^1] screen, enter your name, date of birth, and **[ECCS Cloud Email](/en/google/) address** (`@g.ecc.u-tokyo.ac.jp`).
+3. On the SheerID[^1] screen, enter your name, date of birth, and email address.
    - Additional documents may be requested.
 4. Once verified, your plan name changes to "Kiro Students" and you can start using it immediately.
 
