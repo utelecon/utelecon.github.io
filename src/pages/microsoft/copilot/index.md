@@ -7,7 +7,7 @@ breadcrumb:
 ## 概要
 UTokyo Accountを持つ方であれば，Microsoftの生成AIであるMicrosoft Copilot Chat（以下Copilot Chat）を利用できます．UTokyo Microsoft Licenseの契約の範囲で提供されており，新たな費用負担はありません．
 
-なお，ここで説明するのは，UTokyo Accountを持つ方であれば誰でも無料で使えるCopilot Chat（組織向け・無料）です．Word・Excel・PowerPoint・Outlookなどと連携する有償ライセンス版の「Microsoft Copilot」は，Copilot Chatとは別の機能であり，東京大学では提供していません．また，Microsoft Teams内で使える「Copilot in Teams」は，[一部の教職員のみに限定的に提供](https://univtokyo.sharepoint.com/sites/utokyoportal/Lists/ListNotification/DispForm.aspx?ID=9682)されているものであり，本ページで説明するCopilot Chatとは別物です．東京大学で利用できる生成AIサービスについては，「[生成AI関連情報](https://utelecon.adm.u-tokyo.ac.jp/online/topics/generative-ai)」のページを参照してください．
+なお，ここで説明するのは，UTokyo Accountを持つ方であれば誰でも無料で使えるCopilot Chat（組織向け・無料）です．Word・Excel・PowerPoint・Outlookなどと連携する有償ライセンス版の「Microsoft Copilot」は，Copilot Chatとは別の機能であり，東京大学では提供していません．また，Microsoft Teams内で使える「Copilot in Teams」は，[一部の教職員のみに限定的に提供](https://univtokyo.sharepoint.com/sites/utokyoportal/Lists/ListNotification/DispForm.aspx?ID=9682)されているものであり，本ページで説明するCopilot Chatとは別物です．東京大学で利用できる生成AIサービスについては，「[生成AI関連情報](/online/topics/generative-ai)」のページを参照してください．
 
 Copilot Chatでは，次のようなことができます．
  - Webの情報にもとづく調べ物や要約
@@ -29,7 +29,7 @@ Copilot Chatでは，次のようなことができます．
 
 特に，取り扱いに注意を要する情報（試験やレポートの問題，業務で知り得た機密情報，発表・公開すべきでない研究内容，その他関係者以外が知りえない情報）を入力しての利用は避けてください．プロンプトや応答は基盤モデルの学習には使用されることはなく，AIモデルを改良する目的で人間によるレビューを受けることもないことが，Microsoftより公表されていますが，Microsoftへの送信自体は行われていることに注意する必要があります．[情報セキュリティポータルサイト](https://univtokyo.sharepoint.com/sites/Security/)の情報も参照してください．また，個人向けのCopilotには大学の契約は適用されないため，情報の管理に注意してください．
 
-生成AIを利用してはいけない場面や，利用の条件が決まっている場面もあります．特に**授業においては，生成AIの利用の可否について，授業の特性に応じて担当教員が判断する**ことになっています．所属学科や専攻および各授業の担当教員の**指示に従い，認められていない場合には利用しない**でください．論文誌への投稿についても，生成AIの利用が禁止されている場合や，制限・条件が付けられている場合があるため，よく確認するようにしてください．詳しくは[授業課題・取り組みにおけるAI利用範囲の類型と表示](https://utelecon.adm.u-tokyo.ac.jp/gen-ai/education/ai-use-policy-levels/)をご覧ください．
+生成AIを利用してはいけない場面や，利用の条件が決まっている場面もあります．特に**授業においては，生成AIの利用の可否について，授業の特性に応じて担当教員が判断する**ことになっています．所属学科や専攻および各授業の担当教員の**指示に従い，認められていない場合には利用しない**でください．論文誌への投稿についても，生成AIの利用が禁止されている場合や，制限・条件が付けられている場合があるため，よく確認するようにしてください．詳しくは[授業課題・取り組みにおけるAI利用範囲の類型と表示](/gen-ai/education/ai-use-policy-levels/)をご覧ください．
 
 ## Copilotの種類と違い
 {:#copilot-types}
