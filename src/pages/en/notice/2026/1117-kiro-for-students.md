@@ -81,8 +81,10 @@ For the sign-up page and detailed instructions, please refer to the official Kir
 
 Please contact the appropriate support desk depending on your inquiry:
 
-- **Verification issues** (flagged as ineligible, document upload not working, etc.): [SheerID Support](https://support.sheerid.com/en-US/69a8b67049b85d7b53b4cadb/help-center/contact-form) (first response typically within 72 hours)
-- **Kiro account and credit questions**: Sign in to [app.kiro.dev](https://app.kiro.dev/) and use "Billing (and Account) Support" at the bottom of the page ([support form](https://app.kiro.dev/account/usage?support_form); response typically within 24 hours)
+- **Verification issues** (flagged as ineligible, document upload not working, etc.): [SheerID Support](https://support.sheerid.com/en-US/69a8b67049b85d7b53b4cadb/help-center/contact-form)
+- **Kiro account and credit questions**: Sign in to [app.kiro.dev](https://app.kiro.dev/) and use "Billing (and Account) Support" at the bottom of the page ([support form](https://app.kiro.dev/account/usage?support_form))
+
+According to AWS, the estimated time to a first response is 72 hours for SheerID Support and 24 hours for Kiro support. It may take longer depending on the circumstances.
 
 You can also exchange information and ask questions about using Kiro in the Kiro student community on Discord.
 

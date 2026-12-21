@@ -81,8 +81,10 @@ Kiroは東京大学が組織として契約しているサービスではなく�
 
 本プログラムに関する問い合わせは，内容に応じて以下の窓口へお願いします．
 
-- **学生認証のトラブル**（対象外と判定された，書類をアップロードできない等）：[SheerIDサポート](https://support.sheerid.com/en-US/69a8b67049b85d7b53b4cadb/help-center/contact-form)（初回の返信まで目安72時間）
-- **Kiroのアカウント・クレジットに関する問い合わせ**：[app.kiro.dev](https://app.kiro.dev/)にサインインし，画面下部の「Billing (and Account) Support」から問い合わせてください（[問い合わせフォーム](https://app.kiro.dev/account/usage?support_form)，目安24時間以内に返信）
+- **学生認証のトラブル**（対象外と判定された，書類をアップロードできない等）：[SheerIDサポート](https://support.sheerid.com/en-US/69a8b67049b85d7b53b4cadb/help-center/contact-form)
+- **Kiroのアカウント・クレジットに関する問い合わせ**：[app.kiro.dev](https://app.kiro.dev/)にサインインし，画面下部の「Billing (and Account) Support」から問い合わせてください（[問い合わせフォーム](https://app.kiro.dev/account/usage?support_form)）
+
+AWSによると，初回の返信までの目安は，SheerIDサポートが72時間，Kiroのサポートが24時間とのことです．状況により，これより時間がかかる場合があります．
 
 また，Kiroの利用に関する情報交換や質問は，Kiroの学生コミュニティ（Discord）で行うことができます．
 
