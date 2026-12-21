@@ -30,7 +30,7 @@ title: 生成AI関連情報
 東大のアカウントでの利用について，詳しくは以下のページをご覧ください．
 
 - [ECCSクラウドメールでのGeminiの利用について](/google/gemini/)
-- [Microsoft Copilotによる生成AIチャットの提供について](/notice/2024/03-microsoft-copilot/)（2024年3月1日）
+- [Microsoft Copilot Chat](/microsoft/copilot/)
 
 なおよくお問合せいただきますが，ChatGPTについては全学での契約はありません．
 
