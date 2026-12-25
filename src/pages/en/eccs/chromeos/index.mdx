@@ -8,11 +8,11 @@ breadcrumb:
 
 ECCS provides devices running ChromeOS (hereinafter referred to as "ChromeOS devices"). If you have an ECCS Cloud Email account, you can use these devices to browse the web, join Zoom meetings, and more.
 
-The device provided varies by seat, but either a Chromebook or a Chromebox is at each seat. For locations, see the [ECCS page](../#location_and_business_hours).
+The device provided varies on the location, but either a Chromebook or a Chromebox is provided. For locations, see the [ECCS page](../#location_and_business_hours).
 
-You can also connect your own device and use only the peripherals, such as the monitor and camera, without using the ChromeOS device provided at the seat.[^1] For instructions, see [Seats for Using Your Own Device](/eccs/byod/)(in Japanese).
+It is also possible to connect your own device and use only the peripheral devices, such as the monitor and camera, without using the ChromeOS device provided at the location.[^1] For instructions, see [Locations for Using Your Own Device](/eccs/byod/)(in Japanese).
 
-[^1]: You don't need to have an ECCS Cloud Email account if you use only the peripherals.
+[^1]: You don't need to have an ECCS Cloud Email account if you use only the peripheral devices.
 
 ### Specifications
 
@@ -31,9 +31,9 @@ There are two types of devices: Chromebook and Chromebox. Both run ChromeOS, and
   - ASUS Chromebox 4
     - Intel(R) Core(TM) i5-10210U CPU @ 1.60GHz, SSD 128GB, memory 8GB
 
-Bluetooth 5.2 is supported and has been confirmed to work on the Chromebook. For details, see [Hardware Usage and Configuration](./hardware/).
+Bluetooth 5.2 is supported and works on the Chromebook. For details, see [Hardware Usage and Configuration](./hardware/).
 
-Although these devices have internal storage, there is no guarantee that your data will still be there when you sign in again. **Always save any data you need somewhere outside the device.**
+Although these devices have internal storage, there is no guarantee that your data will still be there when you sign in again. **Always save any data you need outside the device.**
 
 ## Important Precautions
 
@@ -43,24 +43,24 @@ This section covers only the most important precautions.
   - Chromebook
     ![Two USB Type-C cables are connected to the Chromebook. One is secured to the Chromebook and cannot be unplugged, while the other connects to the dock and can be freely plugged in and unplugged. Several cables are connected to the dock. Labels bearing matching numbers are attached to the cables and the corresponding ports on the dock. There are also unused Type-C, Type-A, and SD card ports, which can be used freely.](./img/cables.png)
 
-    - **The following cables and ports may be disconnected or used** (highlighted with light blue boxes in the image):
+    - **The following cables and ports may be disconnected or used** (marked with light blue boxes in the image):
       - The USB Type-C cable connecting the Chromebook to the dock: You may disconnect it and connect it to your own device.
-      - Among the cables connected to the dock, the unused ports labeled "SD card", "Type-A", and "Type-C" on the back: You may connect your own device to these ports.
-    - **Do not disconnect or unplug the following cables or ports** (highlighted with red boxes in the image):
+      - Unused ports on the dock labeled "SD card", "Type-A", and "Type-C" at the back: You may connect your own device to these ports.
+    - **Do not disconnect or unplug the following cables or ports** (marked with red boxes in the image):
       - The USB Type-C cable that is not connected to the dock (it is secured to the Chromebook).
-      - Among the cables connected to the dock, those with numbers written on the back.
+      - Cables connected to the dock, with numbers labeled on the back.
     {/*- ケーブルが外れている場合の対応については，[ケーブルの接続TODO](./hardware/#cables)を参照してください．*/}
     - Chromebox
       - Do not disconnect the cables attached to the Chromebox or the monitor.
 - Do not connect to Wi-Fi.
   - As ChromeOS devices are connected to the network via Ethernet, you can access the internet and other services without connecting to Wi-Fi. If you accidentally connect to a Wi-Fi network, see [If You Have Connected to Wi-Fi](#disconnect-wifi) and delete the saved connection information.
-- When you finish using the device or leave your seat for an extended period, **make sure to save any necessary files before signing out**. Do not leave the device signed in, as this will inconvenience the next person who wants to use it.
+- When you finish using the device or are leaving your seat for an extended period, **make sure to save any necessary files, then sign out**. Make sure that the device is not left signed in, for the next person who will use it.
 
 ## How to Use the Devices
 
 This page focuses on aspects specific to ECCS ChromeOS devices. For general instructions on using ChromeOS, see [Google Help](https://support.google.com).
 
-On ECCS ChromeOS devices, **data saved on the device is not guaranteed to be retained, so you must save your files to cloud storage such as Google Drive or OneDrive**. For details, see [Saving Data (Storage) on ChromeOS Devices](./storage/).
+On ECCS ChromeOS devices, **data saved on the device will not be retained, so you must save your files to cloud storage such as Google Drive or OneDrive**. For details, see [Saving Data (Storage) on ChromeOS Devices](./storage/).
 
 This page explains how to start and end a session. For other topics, see the following pages.
 
@@ -70,7 +70,7 @@ This page explains how to start and end a session. For other topics, see the fol
 - [Setting up Languages and Keyboard Layouts for ChromeOS](./languages/)
 - [Accessibility](./accessibility/)
 - [Using the Linux Development Environment](./linux/)
-- [the Remote Windows Environment](../vdi-windows/usage/#eccs-chromeos)
+- [Using the Remote Windows Environment](../vdi-windows/usage/#eccs-chromeos)
 - [Hardware](./hardware/)
 
 ### Startup and Shutdown
@@ -82,19 +82,19 @@ This page explains how to start and end a session. For other topics, see the fol
   - (For Chromebooks) Open the Chromebook screen once.
      <details>
        <summary>When the external display does not turn on</summary>
-         1. Check whether the USB Type-C cable connected to the dock is disconnected. If it has, reconnect it.
+         1. Check whether or not the USB Type-C cable connected to the dock is disconnected. If it is disconnected, reconnect it.
          ![](./img/display-troubleshooting-dock.png){:.small}
-         2. Check whether the power indicator at the bottom-right corner of the display is lit. If it is not lit, the display is turned off. Press the power button to turn it on.
+         2. Check whether or not the power indicator at the bottom-right corner of the display is lit. If it is not lit, the display is turned off. Press the power button to turn it on.
          ![](./img/display-troubleshooting-display.png){:.small}
         3. If the display still does not turn on, the dock may not have been recognized during startup due to a known issue. For instructions on how to resolve this issue, see [Dock Not Recognized When Starting Up the Chromebook](../defects/chromebook-dock-recognition/).
      </details>
   - (For Chromebox) First, press the Ctrl key on the keyboard.[^2]
 
-    [^2]: You can press any key, but it is best to avoid keys such as Enter, as they may trigger an unintended action.
+    [^2]: You can press any key, but it is best to avoid keys such as the Enter key, as they may trigger an unintended action.
 
     - If the display is off (the power indicator at the bottom right is not lit), press the power button at the bottom right of the display to turn it on.
-    - If the Chromebox itself is off, press the power button on the back of the display, where the Chromebox is located.
-2. You may be prompted to connect to Wi-Fi, but **ignore this screen and wait for it to change.**
+    - If the Chromebox itself is off, press the power button on the back of the Chromebox which is located behind the display.
+2. You may be prompted to connect to Wi-Fi. **Ignore this screen and wait for it to change.**
 
   <details id="disconnect-wifi">
     <summary>If You Have Connected to Wi-Fi</summary>
@@ -122,18 +122,18 @@ This page explains how to start and end a session. For other topics, see the fol
    In the "Enter your email" field, enter your [ECCS Cloud Email](/en/google/) address (the address ending in `@g.ecc.u-tokyo.ac.jp`), then click "Next".
 
   <details>
-    <summary>If “Couldn't find your Google Account” Appears</summary>
+    <summary>If "Couldn't find your Google Account" Appears</summary>
     Go to the [UTokyo Account User Menu](https://utacm.adm.u-tokyo.ac.jp/UserMenu/LoginServlet), select "ECCS Cloud Email", and enter the address shown in the "Current Email Address" field. Email addresses configured as [aliases](/en/google/misc/localpart/) for your ECCS Cloud Email account cannot be used.
   </details>
 
 4. You will be prompted to sign in with your UTokyo Account. Complete the sign-in process.
   - You can also sign in using a FIDO security key instead of a password. Connect the security key to a USB Type-A or USB Type-C port on the dock, click "Sign-in Options", and select "Face, fingerprint, PIN or security key".
     - If the key is not recognized, unplug it and reconnect it.
-  - If you are asked "Stay signed in?", it doesn't matter whether you select Yes or No.
+  - If you are asked "Stay signed in?", you may select either Yes or No.
 
   <details>
      <summary>If "2-Step Verification" Appears at the Next Step</summary>
-     Complete two-step verification using one of the methods shown.
+     Complete the two-step verification using one of the methods shown.
   </details>
 
 5. If you signed in without a password, you will be prompted to set one ("Please create a password to protect your local data").
@@ -150,7 +150,7 @@ This page explains how to start and end a session. For other topics, see the fol
 
      As data stored on the device is encrypted, you cannot recover it if you forget the password. However, you can still start using the device by deleting the stored data.
 
-     Only data stored on the device will be deleted. This will not affect Google Drive or other services associated with ECCS Cloud Email.
+     Only data stored within the device will be deleted. This will not affect Google Drive or other services associated with ECCS Cloud Email.
 
      1. Click "Forgot old password".
      2. A warning stating "Local data will be deleted" will appear. Click "Continue anyway".
@@ -177,7 +177,7 @@ This page explains how to start and end a session. For other topics, see the fol
 
 Always lock the device if you leave your seat temporarily. The device also locks automatically after 15 minutes of inactivity.
 
-This is intended only for brief absences, such as going to the restroom. If you will be away for an extended period, please [sign out](#logout), as leaving the seat occupied may inconvenience other users. Please also note that the Information Technology Center does not guarantee that your session will remain signed in if you leave for a long time.
+This is intended only for brief absences, such as going to the restroom. If you will be away for an extended period, please [sign out](#logout), as leaving the seat occupied may inconvenience other users. Please also note that the Information Technology Center does not guarantee that your session will remain signed in if you leave for an extended period.
 
 To lock the device, use one of the following keyboard shortcuts: 🔍+L or ◉+L (on a Chromebook), or Windows+L (on a Chromebox). Alternatively, click the time display in the bottom-right corner, click the power icon, and select "Lock".
 
@@ -201,7 +201,7 @@ To avoid the [issue where the dock is not recognized when a Chromebook starts up
 
 ## Additional Notes
 
-You can use a Chromebook with its lid either open or closed. Either is fine.
+You can use a Chromebook either in the open or closed configuration.
 
 ## Handling Malfunctions and Problems
 
@@ -215,4 +215,4 @@ For known issues with ChromeOS devices, see [Known Issues with ChromeOS Devices]
 
 If a cable is unplugged and you cannot reconnect it yourself, or if you discover a bug or hardware failure, contact the support desk listed on the [ECCS Usage Support](../support/) page.
 
-When contacting support, it will help you to provide the building name, floor, room number, and the identifier attached to the device or display (e.g., `cbh*****` or `cbx***`).
+When contacting support, it will help you to provide the building name, floor, room number, and the identifier number attached to the device or display (e.g., `cbh*****` or `cbx***`).
