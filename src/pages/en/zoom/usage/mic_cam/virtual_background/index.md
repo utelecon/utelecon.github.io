@@ -103,17 +103,3 @@ When used appropriately in closed areas such as seminars and clubs, both functio
 
      * Click on the “+” to create your original avatar.
   ![](./images/add_avatar_onmeeting.png){:.border}{:.small}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
