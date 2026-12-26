@@ -14,28 +14,28 @@ The steps described on this page are nearly identical for the Zoom desktop app o
 
 ### Setting up before a meeting
 
-1. Launch the Zoom application, open “Settings” and select “video & effects”.
-![](./images/open_settings.png){:.border}
+1. Launch the Zoom application, open “Settings” and select “Video & effects”.
+![](./images/open_settings.png){:.medium.center.border}
 
-2. Select “Backgrounds” and choose the virtual background of your choice. (If you select “None”, no virtual background will be set. Select “Blur” to simply blur the background instead of replacing it with an image or a movie).
-   ![](./images/open_settings_of_virtual_screen.png){:.border}
+2. Select “Backgrounds” and choose the virtual background of your choice. (If you select “None”, no virtual background will be set. Selecting “Blur” simply blurs the background instead of replacing it with an image or a movie.)
+   ![](./images/open_settings_of_virtual_screen.png){:.medium.center.border}
 
    * Select “Add” to upload an original image or video as a virtual background.
-     ![](./images/add_virtual_screen.png){:.border}
+     ![](./images/add_virtual_screen.png){:.medium.center.border}
 
 ### Enabling virtual background during a meeting
 
 1. Press “^” button next to the “Video” button displayed at the bottom of the meeting screen.
-![](./images/open_settings_of_video.png){:.small}
+![](./images/open_settings_of_video.png){:.small.center}
 
 2. Select “Video & effects settings” from the menu. Turn on “Blur my background” only if you want to blur the background.
    ![](./images/select_settings_of_virtual_screen.png){:.small}
 
-3. In the “Video & Effects” window, select ”Backgrounds” and choose the virtual background of your choice. (If you select “None”, no virtual background will be set.)
-   ![](./images/virtual_screen_onmeeting.png){:.border}{:.small}
+3. In the “Video & effects” window, select ”Backgrounds” and choose the virtual background of your choice. (If you select “None”, no virtual background will be set.)
+   ![](./images/virtual_screen_onmeeting.png){:.small.border}
    <br/>
      * Select “Add” to upload an original image or video as a virtual background.
-       ![](./images/add_virtual_screen_onmeeting.png){:.border}{:.small}
+       ![](./images/add_virtual_screen_onmeeting.png){:.small.border}
 
 ## Tips for setting up
 
@@ -56,10 +56,10 @@ When used appropriately in closed areas such as seminars and clubs, both functio
 #### Setting up before a meeting
 
 1. 	Launch the Zoom application, open “Settings” and select “video & effects”.
-![](./images/open_settings.png){:.border}
+![](./images/open_settings.png){:.medium.center.border}
 
 2. Select “Filters”.
-   ![](./images/open_settings_of_video_filter.png){:.border}
+   ![](./images/open_settings_of_video_filter.png){:.medium.center.border}
 
 3. Select the video filter of your choice. (Unlike virtual backgrounds, the video filters do not allow you to upload original images, etc.)
 
@@ -71,20 +71,20 @@ When used appropriately in closed areas such as seminars and clubs, both functio
 2. Select “Video & effects settings” from the menu.
    ![](./images/select_settings_of_video_filter.png){:.small}
 
-3. In the “Video and Effects” window, select “Filters” and choose the video filter of your choice. (The video filter does not allow you to upload original images.) 
+3. In the “Video and effects” window, select “Filters” and choose the video filter of your choice. (The video filter does not allow you to upload original images.) 
    ![](./images/video_filter_onmeeting.png){:.small}
 
 ### Setting up an avatar
 
 #### Setting up before a meeting
 
-1. Launch the Zoom application, open “Settings” and select “video & effects”.
+1. Launch the Zoom application, open “Settings”, and select “Video & effects”.
 ![](./images/open_settings.png){:.border}
 
 2. Select “Avatars”.
    ![](./images/open_settings_of_avatar.png){:.border}
 
-3. Select the avatar of your choice. (When an avatar is set, the camera background will disappear, and only the avatar will be displayed. If a virtual background is set, the set image will be displayed behind the avatar.)
+3. Select the avatar of your choice. (When an avatar is set, the camera background will disappear, and only the avatar will be displayed. If you set a virtual background, it will be displayed behind your avatar.)
    ![](./images/select_avatar.png){:.border}
 
    * Click on the “+” to create your original avatar.
@@ -95,11 +95,11 @@ When used appropriately in closed areas such as seminars and clubs, both functio
 1. Press “^” button next to the “Video” button displayed at the bottom of the meeting screen.
 ![](./images/open_settings_of_video.png){:.small}
 
-2. Select “Video & effects settings” from the menu. (If you turn on “Show Avatar,” display the preconfigured avatar.)
+2. Select “Video & effects settings” from the menu. (If you turn on “Show avatar”, your preconfigured avatar will be displayed.)
     ![](./images/select_settings_of_avatar.png){:.small}
 
 3. Select the avatar of your choice. (When an avatar is set, the camera background will disappear, and only the avatar will be displayed. If a virtual background has been set, the image will be displayed behind the avatar.)
-    ![](./images/avatar_onmeeting.png){:.border}{:.small}
+    ![](./images/avatar_onmeeting.png){:.small.border}
 
      * Click on the “+” to create your original avatar.
   ![](./images/add_avatar_onmeeting.png){:.border}{:.small}
