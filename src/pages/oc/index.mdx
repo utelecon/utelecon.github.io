@@ -8,19 +8,18 @@ redirect_from:
   - /oc/index_2020_s
   - /oc/index_2020_a
 ---
+import Support from "@components/ja/newMembers/Support.md";
 
 import UTokyoAccountChangePassword from "@components/ja/systems/utokyo_account/ChangePassword.mdx";
 import UTokyoAccountMFA from "@components/ja/systems/utokyo_account/MFA.mdx";
 import InformationSecurity from "@components/ja/InformationSecurity.mdx";
 import PrelinkingIdentMyna from "@components/ja/systems/utokyo_account/PrelinkingIdentMyna.mdx";
 
-import UtasLogin from "@components/ja/systems/utas/Login.mdx";
-import UtasConfirmEmail from "@components/ja/systems/utas/ConfirmEmail.mdx";
+import UtasFirstSetting from "@components/ja/newMembers/UtasFirstSetting.mdx"
 
-import UtolLogin from "@components/ja/systems/utol/Login.mdx";
+import UtolFirstSetting from "@components/ja/newMembers/UtolFirstSetting.mdx"
 
-import UTokyoWiFiApply from "@components/ja/systems/utokyo_wifi/Apply.mdx";
-import UTokyoWiFiConnect from "@components/ja/systems/utokyo_wifi/Connect.mdx";
+import UTokyoWiFiFirstSetting from "@components/ja/newMembers/UTokyoWiFiFirstSetting.mdx";
 
 import ZoomSigninBrowser from "@components/ja/systems/zoom/SigninBrowser.mdx";
 import ZoomInstallAppPc from "@components/ja/systems/zoom/InstallAppPc.mdx";
@@ -38,6 +37,8 @@ import EccsCloudEmailUseMail from "@components/ja/systems/eccs_cloud_email/UseMa
 import MicrosoftSignin from "@components/ja/systems/microsoft/Signin.mdx";
 import MicrosoftAccess from "@components/ja/systems/microsoft/Access.mdx";
 import MicrosoftInstallApps from "@components/ja/systems/microsoft/InstallApps.mdx";
+
+import MoreInfo from "@components/ja/newMembers/MoreInfo.md";
 
 ## はじめに:大学生活に必要な情報システム
 
@@ -77,14 +78,7 @@ import MicrosoftInstallApps from "@components/ja/systems/microsoft/InstallApps.m
 
 ## 困ったときは
 
-東京大学の情報システムの利用にあたり，トラブルやうまくいかないこと，不安なことがあれば，**[サポート窓口](/support/)**にご相談ください．チャット・オンライン通話・メールフォーム・対面の 4 つの方法で相談を受け付けており，学生スタッフと教職員が問題解決のお手伝いをします．
-
-たとえば，以下のような質問・相談を歓迎します．
-
-- このページに書かれた準備手順をやってみたが，うまくいかない
-- オンライン授業に参加しようとしたら，直前にトラブルが起きた
-- 授業の資料がダウンロードできない
-- キャンパス内でWi-Fiに接続できない
+<Support />
 
 {/* 以下の手順説明は他のページと共通しているため，変更があった場合に対応しやすいよう，コンポーネントとして定義したものをこのファイル上部で import して埋め込んでいる．実体は `src/components/ja/systems` ディレクトリにある． */}
 
@@ -123,36 +117,17 @@ import MicrosoftInstallApps from "@components/ja/systems/microsoft/InstallApps.m
 ### UTAS（学務システム）
 {:#utas}
 
-- **練習：ログインしてみる**
-  <UtasLogin variant="oc" />
-- **確認：メールアドレスが登録されているか確認する**
-  <UtasConfirmEmail />
-{:.procedure}
+<UtasFirstSetting />
 
 ### UTOL（学習管理システム）
 {:#utol}
 
-- **練習：ログインしてみる**
-  <UtolLogin />
-- **初回ログイン時：データの研究利活用に関する許諾を選択する**
-  UTOLに初めてログインすると，UTOLに記録されたデータを教育研究およびシステム改善に利用することについての確認画面が表示されます．
-  内容，特に「UTOLにおけるプライバシーポリシーの例外」を確認し，**「同意する」または「同意しない」**を選択して，「保存する」を押してください．同意の有無にかかわらずUTOLは通常どおり利用でき，この設定は後から変更できます．
-  ![UTOLのデータの研究利活用に関する許諾画面。内容を確認し，「同意する」または「同意しない」を選択して「保存する」を押します。](img/utol_data_use_consent.png){:.border .medium}
-- **任意の作業：メール・LINE・Slackと通知を連携する**
-  履修しているコースで更新があったときに，メールやLINE，学内向けSlackである[UTokyo Slack](/slack/)で通知を受け取ることができます．設定手順は，「[UTOLからの通知を設定する](/utol/notification/)」を参照してください．
-{:.procedure}
+<UtolFirstSetting />
 
 ### UTokyo Wi-Fi（学内Wi-Fi）
 {:#utokyo_wifi}
 
-- **作業：アカウントの発行を申請する**
-  <UTokyoWiFiApply utasOnly />
-- **作業：実際に接続する**
-  <UTokyoWiFiConnect
-    applyStep="上の手順"
-    connectConfiguration={<a href="/utokyo_wifi/#connect-configuration">UTokyo Wi-Fiのページの「接続の詳細な設定」</a>}
-  />
-{:.procedure}
+<UTokyoWiFiFirstSetting />
 
 ### Zoom（ビデオ会議）
 {:#zoom}
@@ -239,8 +214,4 @@ import MicrosoftInstallApps from "@components/ja/systems/microsoft/InstallApps.m
 
 ## もっと知りたい
 
-お疲れさまでした．以上で大学生活に必要な情報システムに関する準備手順は終わりです．もし，ここまでの手順の中でうまくいかないことがあれば，**[サポート窓口](/support/)**に相談してください．
-
-このサイト「**情報システムの総合案内サイト @ 東京大学**」，愛称「**utelecon**」では，東京大学の情報システムを使いこなすための情報をたくさん紹介しています．授業で使っていてよくわからなくなったときはもちろん，サークルや勉強会などで，Web会議やその他の情報システムを使う機会もあると思います．そんなときに，ぜひこのサイトを訪れてみてください．
-
-また，uteleconでは[公式Xアカウント](https://x.com/utelecon_pr)を通じて，更新情報やお知らせなどを発信しています．ぜひフォローして，最新の情報を得てください．
+<MoreInfo />
