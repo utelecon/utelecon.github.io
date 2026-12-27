@@ -1,0 +1,24 @@
+import If from "@components/utils/If.astro";
+
+{/**
+  * @typedef {object} Props
+  * @property {"lecturer" | "student"} [variant] 既定値は`"lecturer"`
+  */}
+
+<div class="box">
+
+<If cond={props.variant === "student"}>
+
+The **Permitted AI Use** set by course instructors for each "Assignment" is shown on the submission screen, so please check it before working on the assignment. For more details, please see “[Classifying and Indicating Permitted AI Use in Coursework](/en/gen-ai/education/ai-use-policy-levels/)”.
+
+![](./task_with_ai_use_policy.png)
+
+<Fragment slot="else">
+
+Setting the **Permitted AI Use** is required when creating an "Assignment" in UTOL. For more details, please see “[Classifying and Indicating Permitted AI Use in Coursework](/en/gen-ai/education/ai-use-policy-levels/)”.
+
+</Fragment>
+
+</If>
+
+</div>
