@@ -12,7 +12,7 @@ The history of a conversation with AI can be shared with other people.
 	![Google Gemini sharing a conversation 1](../../../gen-ai/basics/img/gemini_share.png)
 1. "Connecting to Google Drive" appears, so choose "Continue"
 	![Google Gemini sharing a conversation 2](../../../gen-ai/basics/img/gemini_share_continue.png)
-1. A menu appears for choosing who to share with; choose the one that is appropriate. This is the same as [sharing a file on Google Drive](https://utelecon.adm.u-tokyo.ac.jp/en/google/drive/share/), and there are the following three options
+1. A menu appears for choosing who to share with; choose the one that is appropriate. This is the same as [sharing a file on Google Drive](/en/google/drive/share/), and there are the following three options
    - share only with specified people
    - share with people at UTokyo (with an ECCS Cloud Email account)
    - share with anyone with a link

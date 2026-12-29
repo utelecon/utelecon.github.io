@@ -36,7 +36,7 @@ Please access Google Drive through the following link.
 
 **[Google Drive](https://drive.google.com/a/g.ecc.u-tokyo.ac.jp/drive/)**{:.box.center}
 
-When accessing Google Drive, if you are not logged in, you will be prompted to do so. Please refer to the "[Initial Setup Procedures](/en/google/#initial-setup-procedures)" section on the ECCS Cloud Email page for login instructions.
+When accessing Google Drive, if you are not logged in, you will be prompted to do so. Please refer to the "[Initial Setup Procedures](/en/google/#initial-setup)" section on the ECCS Cloud Email page for login instructions.
 
 ### Creating, Editing, Uploading, and Downloading Files
 

@@ -51,16 +51,16 @@ UTokyo Accountで利用するOneDriveには，ストレージ容量の制限が�
 ### ファイルを作成・編集・アップロード・ダウンロードする
 ファイルを作成，編集，アップロード，ダウンロードする方法については，以下のページを参照してください．
 
-**[OneDriveの基本的な使い方](basic/)**{:.box.center}
+**[OneDriveの基本的な使い方](./basic/)**{:.box.center}
 
 ### ファイルを共有する
 OneDrive上のファイルを共有する方法については，以下のページを参照してください．
 
-**[OneDriveでファイルを共有する](share/)**{:.box.center}
+**[OneDriveでファイルを共有する](./share/)**{:.box.center}
 
 また，以下のページで，ファイルを共有する際に推奨される設定をユースケースごとに説明しています．あわせて参照してください．
 
-**[OneDriveファイル共有のおすすめの利用方法](recommendation/)**{:.box.center}
+**[OneDriveファイル共有のおすすめの利用方法](./recommendation/)**{:.box.center}
 
 ## その他
 ### アプリについて

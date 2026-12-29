@@ -8,7 +8,7 @@ Kenjiro Taura, Executive Director and Vice President (in charge of Education and
 
 ## Overview
 
-**Each instructor needs to state clearly what AI use they permit, for each class and each assignment** (see [About the Use of AI Tools in Classes (ver. 1.0)](https://utelecon.adm.u-tokyo.ac.jp/en/docs/ai-tools-in-classes/)). This page offers a set of typical choices for that purpose: a classification of AI use scenarios (S1–S5), and **permitted AI use labels (T0–T5)** indicating how far along that scale AI use is permitted. From here on, for each class and assignment, please choose one of these or "Other" and show it to your students.
+**Each instructor needs to state clearly what AI use they permit, for each class and each assignment** (see [About the Use of AI Tools in Classes (ver. 1.0)](/en/docs/ai-tools-in-classes/)). This page offers a set of typical choices for that purpose: a classification of AI use scenarios (S1–S5), and **permitted AI use labels (T0–T5)** indicating how far along that scale AI use is permitted. From here on, for each class and assignment, please choose one of these or "Other" and show it to your students.
 
 From the 2026 A Semester, you will be able to select such a label and show it to students when you post an assignment on UTOL (scheduled for introduction at the end of September).
 
@@ -20,7 +20,7 @@ Whether it is appropriate for students to use AI should be decided in light of t
 
 This page and this feature do not themselves determine in which situations AI use **should** or **should not** be permitted, but some thoughts on the underlying principles are given at the end of this page.
 
-Our basic principles have been set out for some time now, for instructors in [About the Use of AI Tools in Classes (ver. 1.0)](https://utelecon.adm.u-tokyo.ac.jp/en/docs/ai-tools-in-classes/) and for students in [Notification to Students on the Use of AI Tools in Classes (ver. 1.0)](https://utelecon.adm.u-tokyo.ac.jp/en/docs/ai-tools-in-classes-students/). This page puts into practice the following parts of those documents:
+Our basic principles have been set out for some time now, for instructors in [About the Use of AI Tools in Classes (ver. 1.0)](/en/docs/ai-tools-in-classes/) and for students in [Notification to Students on the Use of AI Tools in Classes (ver. 1.0)](/en/docs/ai-tools-in-classes-students/). This page puts into practice the following parts of those documents:
 
 - For instructors: "[2] Clearly state your stance as instructor on the use of generative AIs for each class and assignment."
 - For students: "[2] [Use in Classes] ... Please follow the guidelines set by your department, section, and each class instructor regarding the use of these tools."

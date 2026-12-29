@@ -42,7 +42,7 @@ Microsoftは下記以外のシステムも提供しており，それらにつ�
 
 Word，Excel，PowerPointなど，機器にインストールして利用するOfficeアプリです．それぞれのアプリの最新版のみを利用することができます．利用開始の手順については以下をご覧ください．
 
-**[UTokyo Microsoft LicenseでOfficeアプリをインストールする](install/)**{:.box.center}
+**[UTokyo Microsoft LicenseでOfficeアプリをインストールする](./install/)**{:.box.center}
 
 ### OneDrive
 {:#onedrive}
@@ -61,14 +61,14 @@ Webブラウザ上でOneDrive上にあるファイルを編集するには，Web
 - [Officeアプリの利用対象者](#office_apps)でない方がOfficeを利用する場合
 - 権限などの理由により，機器にOfficeアプリをインストールできない場合
 
-Web版Officeを利用してOneDrive上でファイルを作成・編集する方法については**[OneDriveの基本的な使い方](onedrive/basic/)**をご覧ください．
+Web版Officeを利用してOneDrive上でファイルを作成・編集する方法については**[OneDriveの基本的な使い方](./onedrive/basic/)**をご覧ください．
 
 ### Teams
 {:#teams}
 
 **教職員のみが利用できます**
 
-チャットやビデオ会議などができるビジネスコミュニケーションツールです．利用手順などの説明は**[東京大学版Microsoft Teams利用者マニュアル](https://univtokyo.sharepoint.com/sites/utokyoportal/wiki/SiteAssets/d/Useful_Tools/%E3%80%8C%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E7%89%88_Microsoft_Teams%E5%88%A9%E7%94%A8%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB%EF%BC%8820210311%EF%BC%89%E3%80%8D.pdf)**をご覧ください（教職員のみアクセス可）．
+チャットやビデオ会議などができるビジネスコミュニケーションツールです．利用手順などの説明は**[東京大学版Microsoft Teams利用者マニュアル](https://univtokyo.sharepoint.com/sites/utokyoportal/wiki/SiteAssets/d/Useful_Tools/%E3%80%8C%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E7%89%88_Microsoft_Teams%E5%88%A9%E7%94%A8%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB%EF%BC%8820210311%EF%BC%89%E3%80%8D.pdf)**をご覧ください（教職員のみアクセス可）．なお，このマニュアルは2021年3月時点のもので，現在の画面とは異なる場合があります．
 
 また，Teams会議での表示名の変更方法については，**[Microsoft Teams会議での表示名を変更する](/articles/teams-display-name/)**をご覧ください．
 
@@ -106,9 +106,9 @@ UTokyo Microsoft Licenseで提供されるシステムを利用するには，UT
 
 以下の画像のようにサインインを要求された場合には，入力欄にUTokyo Account（数字10桁の共通ID + `@utac.u-tokyo.ac.jp`）を入力して，画面の指示に従って続けてください．
 
-![](img/microsoft-signin-instruction-1.png){:.small.center.border}
+![](./img/microsoft-signin-instruction-1.png){:.small.center.border}
 
-詳しい手順や，他のMicrosoftアカウントとの使い分けに関しては，「[UTokyo Accountを用いてMicrosoftのシステムにサインインする](signin/)」を参照してください．
+詳しい手順や，他のMicrosoftアカウントとの使い分けに関しては，「[UTokyo Accountを用いてMicrosoftのシステムにサインインする](./signin/)」を参照してください．
 
 ## Microsoftが提供するその他のライセンス
 {:#related_licenses}
@@ -116,8 +116,8 @@ UTokyo Microsoft Licenseで提供されるシステムを利用するには，UT
 以下では，UTokyo Microsoft License以外の，学内で利用可能なMicrosoftのシステムに関わるライセンスを紹介します．
 
 なお，次のものは以前は提供されていましたが，**現在は提供が終了しており，利用できません**．
-- [UTokyo Microsoft Windows 10 for students](windows_education_for_students/)（学生に限り，WindowsをEducationエディションにアップグレードするライセンス）
-- [UTokyo Microsoft Azure Dev Tools for Teaching](adt4t/)（Microsoftの教育機関向けの開発者用ソフトウェアライセンス）
+- [UTokyo Microsoft Windows 10 for students](./windows_education_for_students/)（学生に限り，WindowsをEducationエディションにアップグレードするライセンス）
+- [UTokyo Microsoft Azure Dev Tools for Teaching](./adt4t/)（Microsoftの教育機関向けの開発者用ソフトウェアライセンス）
 
 
 ### 共用PC等向けMicrosoftライセンス

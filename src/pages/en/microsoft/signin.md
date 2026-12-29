@@ -25,9 +25,9 @@ This section explains how to sign in using your UTokyo Account if a screen appea
 When signing in to Microsoft systems using UTokyo Account, contrary to signing in to other systems, you may encounter a sign-in screen that includes the Microsoft logo. In that case, please follow the steps below to sign in. On the other hand, if the screen is not as shown below but a normal sign-in screen (with a picture of the Akamon Gate) is displayed, please sign in following "[Sign in to the ICT systems with your UTokyo Account](/en/utokyo_account/#signin)."
 
 <figure class="gallery">
-<img src="img/microsoft-signin-instruction-1.png" class="medium center border">
-<img src="img/microsoft-signin-instruction-3.png" class="medium center border">
-<img src="img/microsoft-signin-instruction-2.png" class="medium center border">
+<img src="./img/microsoft-signin-instruction-1.png" class="medium center border">
+<img src="./img/microsoft-signin-instruction-3.png" class="medium center border">
+<img src="./img/microsoft-signin-instruction-2.png" class="medium center border">
 </figure>
 
 1. Please check the displayed screen and follow the instructions below.
