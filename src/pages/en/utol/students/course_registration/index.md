@@ -47,7 +47,7 @@ Registrations through UTAS or by the course instructors can be made by following
 
 If a course instructor has set up a course so that students can “audit” it, students can register for the course by themselves (”self-registration”) and view the course contents. To register for a course that allows “self-registration”, follow the steps below.
 
-1. To find the course you wish to enroll in, use the [Search Course function](../course_search/). If you check the “Only courses that can be registered” box, only courses that allow “self-registration” will be displayed.
+1. To find the course you wish to enroll in, use the [Search Course function](./../course_search/). If you check the “Only courses that can be registered” box, only courses that allow “self-registration” will be displayed.
 
     ![](./search.png)
 
