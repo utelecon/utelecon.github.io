@@ -23,14 +23,14 @@ Due to changes in Microsoft's services, this service is no longer available as o
 1. Access the following Azure Dev Tools for Teaching page below.
     <b class="box center"><a href="https://aka.ms/devtoolsforteaching/">Azure Dev Tools for Teaching</a></b>
 1. Press the "Sign In" button.
-    ![](sign_in.png){:.border.medium}
+    ![](./sign_in.png){:.border.medium}
 1. The sign-in screen will appear if you are not already signed in. Enter your UTokyo Account (10-digit Common ID + `@utac.u-tokyo.ac.jp`).
 1. After signing in, you will be taken to the "Student Verification" and "Terms" screens sequentially. Follow the instructions on the screen to proceed.
-    <figure class="gallery"><img src="student_verification.png"><img src="terms.png"></figure>
+    <figure class="gallery"><img src="./student_verification.png"><img src="./terms.png"></figure>
 1. Once you reach the "Microsoft Azure" screen, open "Software" from the menu on the left side of the "Education" screen.<br>* If the "Education" screen is not displayed, search it from the search box at the top of the screen.
-    ![](education.png){:.border.medium}
+    ![](./education.png){:.border.medium}
 1. A list of software will be displayed, so download the software you wish to use.
-    ![](software.png){:.border.medium}
+    ![](./software.png){:.border.medium}
 
 ## Others
 

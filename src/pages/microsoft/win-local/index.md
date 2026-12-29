@@ -22,14 +22,14 @@ Windows では，パソコンセットアップ時のユーザーアカウント
 1. もし LAN ケーブルを接続されている場合は，必ず抜いてください．
 1. そのままネットワークに接続されていない状態で，パソコンの電源を入れてください．
 1. パソコンが起動し，セットアップ画面になります．この画面のまま， **Shift キーを押しながら F10 キー**を押してください．
-   ![step2](step2.webp){:.medium}
+   ![step2](./step2.webp){:.medium}
 1. 黒いウィンドウ（コマンドプロンプト）が開くので，黒いウィンドウ内を一度クリックし，「`oobe¥BypassNRO.cmd`」と入力， Enter キーを押してください．パソコンが再起動します．
-   ![step3-1](step3-1.webp)
-   ![step3-2](step3-2.webp){:.medium}
+   ![step3-1](./step3-1.webp)
+   ![step3-2](./step3-2.webp){:.medium}
 1. 再起動後，もう一度セットアップ画面が開きます．**ネットワークのセットアップはしない**ように気をつけながら，指示に従いセットアップを進めてください．
-   ![step2](step2.webp){:.medium}
-   ![step4-2](step4-2.webp){:.medium}
-   ![step4-3](step4-3.webp){:.medium}
+   ![step2](./step2.webp){:.medium}
+   ![step4-2](./step4-2.webp){:.medium}
+   ![step4-3](./step4-3.webp){:.medium}
 1. ネットワークのセットアップ画面で，ネットワークに接続せずに「**インターネットに接続していません**」を選択してください．
    ※ ネットワークにはセットアップ後に接続可能です．
     <details>
@@ -38,24 +38,24 @@ Windows では，パソコンセットアップ時のユーザーアカウント
       **Shift キーを押しながら F10 キー**を押し，手順 3. に戻ってください．
     </details>
 
-   ![step5](step5.webp)
+   ![step5](./step5.webp)
 1. ここで再度ネットワークに接続するか問われた場合には，「**制限された設定で続行**」を選択してください．
-   ![step6](step6.webp){:.medium}
+   ![step6](./step6.webp){:.medium}
 1. 作成するローカルアカウントのユーザー名の入力を求められます．好きなユーザー名を入力してください．
    - プログラミングなどをする上では，ユーザー名にスペースや全角文字を使用しないほうが便利な場合もあります．
-   ![step7](step7.webp){:.medium}
+   ![step7](./step7.webp){:.medium}
 1. パスワードを設定します．起動時などに，このパソコンにサインインする際に使用するパスワードです．このパスワードを忘れるとサインインできなくなりますので注意してください．
-   ![step8-1](step8-1.webp){:.medium}
-   ![step8-2](step8-2.webp){:.medium}
+   ![step8-1](./step8-1.webp){:.medium}
+   ![step8-2](./step8-2.webp){:.medium}
 1. パスワードを忘れた際に復旧するための秘密の質問を 3 つ求められるので，設定してください．
-   ![step9](step9.webp){:.medium}
+   ![step9](./step9.webp){:.medium}
 1. プライバシー設定の選択をします．お好みで選択してください．
-   ![step10](step10.webp){:.medium}
+   ![step10](./step10.webp){:.medium}
 1. あと少しで終了する旨などが表示されるので，しばらく待ってください．
-   ![step11-1](step11-1.webp){:.medium}
-   ![step11-2](step11-2.webp){:.medium}
+   ![step11-1](./step11-1.webp){:.medium}
+   ![step11-2](./step11-2.webp){:.medium}
 1. 下記画面が表示されましたら，ローカルアカウントを作成したセットアップはこれで完了です．
-   ![step12](step12.webp){:.medium}
+   ![step12](./step12.webp){:.medium}
 1. ネットワークの設定， Windows Update を行ってください．
    **[UTokyo Wi-Fi （学内無線 LAN）](/utokyo_wifi/)**{:.box.center}
    **[Windows Updates をインストールする（Microsoft サポート）](https://support.microsoft.com/ja-jp/windows/windows-%E3%81%AE%E6%9B%B4%E6%96%B0-3c5ae7fc-9fb6-9af1-1984-b5e0412c556a)**{:.box.center}
