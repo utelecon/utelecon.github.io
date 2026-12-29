@@ -90,10 +90,3 @@ These rules will be checked regularly, and the following actions will be taken f
 - For shared drives where users other than ECCS Cloud Email have "Manager" access authorization, we will notify the Manager via email of the rule violation and request corrective action. If no corrective action is taken, the system will change the access authorization of users other than ECCS Cloud Email from "Manager" to "Content Manager."
     - If the Manager is no longer assigned, the shared drive may be deleted.
 
-<!--
-
-## 利用例
-
-share後編もあるがここに簡単に書いておいてもよさそう？
-
--->
