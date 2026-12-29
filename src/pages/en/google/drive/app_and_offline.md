@@ -21,7 +21,7 @@ The Google Drive app for computers is called “Google Drive for desktop”. For
 - With this app, files on Google Drive can be displayed in Windows File Explorer or macOS Finder in the same way as files stored on your computer.
 - Files stored on Google Drive that use Google services, such as Google Docs, are viewed and edited in a web browser even when you open them from File Explorer or Finder.
 - Files stored on Google Drive that do not use Google services, such as PDF files and image files, can be opened directly on your computer from File Explorer or Finder.
-- By default, files are stored only on Google Drive and are downloaded as needed when you open them. Therefore, simply installing the app does not allow you to open files on Google Drive when your computer is offline. For information on using files offline, please refer to the “[Using Google Drive Offline](#using-google-drive-offline)” section on this page.
+- By default, files are stored only on Google Drive and are downloaded as needed when you open them. Therefore, simply installing the app does not allow you to open files on Google Drive when your computer is offline. For information on using files offline, please refer to the “[Using Google Drive Offline](#offline)” section on this page.
 
 ### App for Smartphones and Tablets
 
@@ -31,7 +31,7 @@ For detailed instructions on how to use the Google Drive app for smartphones and
 - Files stored on Google Drive that use Google services, such as Google Docs, can be opened in the corresponding Google service app if you have them installed.
 - Some files stored on Google Drive, such as PDF files and image files, can be viewed directly in the Google Drive app.
 - If a file stored on Google Drive does not use a Google service and is not supported by the Google Drive app, you can open it with another app on your smartphone or tablet if an app that supports the file is installed.
-- By default, files are stored only on Google Drive and are downloaded as needed when you open them. Therefore, simply installing the app does not allow you to open files in Google Drive when your smartphone or tablet is offline. For information on using files offline, please refer to the “[Using Google Drive Offline](#using-google-drive-offline)” section on this page.
+- By default, files are stored only on Google Drive and are downloaded as needed when you open them. Therefore, simply installing the app does not allow you to open files in Google Drive when your smartphone or tablet is offline. For information on using files offline, please refer to the “[Using Google Drive Offline](#offline)” section on this page.
 
 ## Using Google Drive Offline
 {:#offline}

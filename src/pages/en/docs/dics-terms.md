@@ -31,8 +31,8 @@ The basic terms of provision are based on the Information System Security Manage
     - Terms of service: [Trust Center](https://www.mathworks.com/company/trust-center.html?s_tid=gf_tc) 
 - [UTokyo Account Identity Verification Service](/en/utokyo_account)
     - External service provider: Division for Information and Communication Systems, UTokyo
-    - Terms of service: [UTokyo Account の管理及び運用に関する細則](https://utelecon.adm.u-tokyo.ac.jp/utokyo_account/UTokyoAccountsaisoku.pdf) (in Japanese)
-- [LinkedIn Learning](/en/lil/)
+    - Terms of service: [UTokyo Account の管理及び運用に関する細則](/utokyo_account/UTokyoAccountsaisoku.pdf) (in Japanese)
+- [LinkedIn Learning](/lil/) (in Japanese)
     - External service provider: LinkedIn Corporation
     - Terms of service: [User Agreement](https://www.linkedin.com/legal/user-agreement?trk=homepage-basic_footer-user-agreement) 
 
