@@ -5,6 +5,9 @@ redirect_from:
   - /webex/browse_samples/
 ---
 
+import ExcuseForAccuracy from '@components/ja/ExcuseForAccuracy.mdx'
+
+<ExcuseForAccuracy />
 
 ## 授業のオンライン化
 授業をオンライン化した場合の留意点を示しつつ，授業のモデルを紹介します．ここで紹介するモデルは，あくまでも一例ですので，学生さんが学べる構成になるための参考の一つとしてお考えください．
