@@ -10,7 +10,7 @@ Kenjiro Taura, Executive Director and Vice President (in charge of Education and
 
 **Each instructor needs to state clearly what AI use they permit, for each class and each assignment** (see [About the Use of AI Tools in Classes (ver. 1.0)](https://utelecon.adm.u-tokyo.ac.jp/en/docs/ai-tools-in-classes/)). This page offers a set of typical choices for that purpose: a classification of AI use scenarios (S1–S5), and **permitted AI use labels (T0–T5)** indicating how far along that scale AI use is permitted. From here on, for each class and assignment, please choose one of these or "Other" and show it to your students.
 
-From the 2026 A Semester, you will be able to select such a label and show it to students when you post an assignment on UTOL (scheduled for introduction at the end of September).
+From the 2026 A Semester, you will be able to select such a label and show it to students when you post an assignment on UTOL.
 
 \* Please note that communicating to students what AI use is permitted is necessary for every assignment, whether or not it is posted on UTOL.
 

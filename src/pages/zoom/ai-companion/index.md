@@ -6,7 +6,7 @@ breadcrumb:
 
 ## AI Companionの概要
 
-[東京大学のZoomアカウント](../)では，Zoomミーティング等における生成AIを活用したアシスタント機能である"Zoom AI Companion"を利用できます．
+[東京大学のZoomアカウント](./../)では，Zoomミーティング等における生成AIを活用したアシスタント機能である"Zoom AI Companion"を利用できます．
 
 ### 機能
 
@@ -27,7 +27,7 @@ AI Companionを含む生成AIを活用した機能を利用する際は，以下
 
 まず，生成AIの利用についての一般的な注意事項については，以下を参照してください．
 
-- [東京大学における生成AI利用に係るセキュリティガイドライン（2024年3月12日）](https://univtokyo.sharepoint.com/sites/Security/SitePages/ai_use_security_guideline.aspx)<small>※閲覧にはUTokyo Accountでのサインインが必要です</small>
+- [情報セキュリティと情報漏洩リスク](/gen-ai/security/)
 - **[生成系AI(ChatGPT, BingAI, Bard, Midjourney, Stable Diffusion等)について（2023年4月3日）](/docs/20230403-generative-ai/)**
 - [東京大学の学生の皆さんへ：AIツールの授業における利用について（2023年5月26日付／2023年5月29日掲載）](/docs/ai-tools-in-classes-students/)
 - [AIツールの授業における利用について（2023年4月28日付／2023年5月16日掲載）](/docs/ai-tools-in-classes/)
@@ -49,10 +49,10 @@ AI Companionを含む生成AIを活用した機能を利用する際は，以下
 
 AI Companionの機能を利用するには，ミーティング前に利用したい機能を予め有効化する必要があります．なお一部機能については，AI Companionの機能を有効化した後に作成したミーティングに対してのみ，「ミーティング開始時に機能を有効にする」設定が反映されます．
 
-1. 「[Zoom ブラウザからサインインする方法](../signin/#browser)」の手順でZoomにサインインしてください．
+1. 「[Zoom ブラウザからサインインする方法](./../signin/#browser)」の手順でZoomにサインインしてください．
 2. 「設定」タブを開いてください．
 3. 「AI Companion」タブを開いてください．
-   ![](img/setting.png)
+   ![](./img/setting.png)
 4. 使用したい機能に応じて，有効化・設定してください．
    - 一部の機能は，「管理者によりロック済み」と表示され，設定を変更できなくなっています．
    - 各機能の設定の詳細に関しては，「[Settings and Configuration for Zoom AI Companion](https://support.zoom.com/hc/en/category?id=kb_category&kb_category=891c5079c3bdf1104b490e8dc00131da)」に記載の各ページにある"User"に関する項目を参照してください．
