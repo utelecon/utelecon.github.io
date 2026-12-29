@@ -2,6 +2,10 @@
 title: Online Class Supporters Program (2020 A Semester)
 ---
 
+import ExcuseForAccuracy from '@components/en/ExcuseForAccuracy.mdx'
+
+<ExcuseForAccuracy />
+
 Notifications
 ---------------------------
 
