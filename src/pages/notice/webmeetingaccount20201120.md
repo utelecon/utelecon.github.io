@@ -7,6 +7,10 @@ redirect_from:
   - /notice/webmeetingaccount20200916
 ---
 
+import ExcuseForAccuracy from '@components/ja/ExcuseForAccuracy.mdx'
+
+<ExcuseForAccuracy />
+
 2021年度もウェブ会議システム（Zoom, Webex, Google Meet） の継続利用ができることを既に通知しています。現在利用中のサービスには各サービスごとのアカウントで利用していますが、それらはUTokyo Accountに切り替わります。以下をお読みいただき必要であれば準備をお願いいたします。
 
 ## [Zoom](/zoom/)
@@ -17,11 +21,11 @@ redirect_from:
 	1. ウェビナーを開催できるライセンス・同時接続数301以上の大規模ミーティングを開催できるライセンスは利用時にのみ申請によって共通ID`@utac.u-tokyo.ac.jp`という形式のアカウントにのみ付与します。オンライン授業やイベントのためにこれらが必要な場合、下の申し込みフォームから教職員が申し込みください。（学生は教職員にご相談ください。）
 	1. <span style="color: green;">オンライン授業では原則ウェビナーではなくミーティングをお使いください。</span> ウェビナーを申請される際には、本当にZoomウェビナーが必要かどうか、ZoomミーティングやWebex Eventsの利用も併せてご検討ください。
 
-**申し込みフォーム：**　<br>
-<a href="https://forms.office.com/Pages/ResponsePage.aspx?id=T6978HAr10eaAgh1yvlMhAOryJfPzL1FjzXqqqmbJCVUNFdHNUlYR1ZFNkdSUTRGVVBPWVc3NlRYTC4u" target="_blank" rel="noopener">ウェビナー・301人以上の大規模ミーティングを開催できる大学ライセンスのリクエストフォーム</a> <br>
+**申し込みフォーム：**　<br />
+<a href="https://forms.office.com/Pages/ResponsePage.aspx?id=T6978HAr10eaAgh1yvlMhAOryJfPzL1FjzXqqqmbJCVUNFdHNUlYR1ZFNkdSUTRGVVBPWVc3NlRYTC4u" target="_blank" rel="noopener">ウェビナー・301人以上の大規模ミーティングを開催できる大学ライセンスのリクエストフォーム</a> <br />
 （フォームには **共通ID（数字10桁）@utac.u-tokyo.ac.jp** でのサインインが必要です。なお、大規模ミーティングのライセンスは付与までに約1週間、ウェビナーは2週間かかります。余裕をもってお申込みください。）
 
-**<span style="color: red;">注意：</span>**　<br>
+**<span style="color: red;">注意：</span>**　<br />
 1. ウェビナー・大規模ミーティングを開催できるライセンスを申し込みフォームから申し込まれた方は特に連絡がなければ利用できます。申し込まれていない場合は早めに申し込みをお願いします。
 1. ウェビナー・大規模ミーティングとも大学全体でのライセンス数に限りがあることはご了承ください。
 
