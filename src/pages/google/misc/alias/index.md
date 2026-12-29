@@ -29,11 +29,11 @@ ECCSクラウドメールのGmailでは，アカウント所持者が設定を�
     - 初期状態では「エイリアスとして扱います。」にチェックが入っており，登録するメールアドレスがECCSクラウドメールのメールアドレスと同等として扱われます（例えば，登録するメールアドレスに送られたメールが，ECCSクラウドメールのGmailの受信トレイにも表示されます）．ただし，他のアカウントの代理でメールを送信する場合など，「エイリアスとして扱います。」のチェックを外すことが推奨される場合があります．設定の詳細については，Googleのヘルプ「[Gmail の「エイリアスとして扱います」の使用方法](https://knowledge.workspace.google.com/admin/users/should-i-uncheck-treat-as-an-alias-in-gmail?hl=ja)」を参照してください．
 
 <figure class="center">
-    <img src="alias-01.png">
+    <img src="./alias-01.png">
     <figcaption>設定画面</figcaption>
 </figure>
 
 <figure class="center">
-    <img src="alias-02.png">
+    <img src="./alias-02.png">
     <figcaption>メールアドレス追加画面</figcaption>
 </figure>
