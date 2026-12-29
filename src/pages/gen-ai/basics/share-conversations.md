@@ -12,7 +12,7 @@ AIとの会話の履歴を他の人と共有することができます．
 	![Google Gemini 会話共有1](img/gemini_share.png)
 1. 「Google ドライブに接続します」が出るので「続行」
 	![Google Gemini 会話共有2](img/gemini_share_continue.png)
-1. どの範囲の人と共有するかを選ぶメニューがでてくるので適切なものを選ぶ．これは[Googleドライブでファイルを共有する](https://utelecon.adm.u-tokyo.ac.jp/google/drive/share/) 場合と同じで以下の3種類があります
+1. どの範囲の人と共有するかを選ぶメニューがでてくるので適切なものを選ぶ．これは[Googleドライブでファイルを共有する](/google/drive/share/) 場合と同じで以下の3種類があります
    - 指定した人とのみ共有
    - 東大の人（ECCSクラウドメール）なら見られる状態で共有
    - 誰でも見られる状態で共有

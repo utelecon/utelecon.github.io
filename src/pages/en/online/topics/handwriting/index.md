@@ -26,7 +26,7 @@ The writing is done on a tablet such as an iPad using a pen for tablets, and the
     - Practical example: [Good Practice of Online Class / Dr. Kaoru Irie Mathematical Statistics I, II](/good-practice/interview/irie/) (in Japanese) (A video report by Dr. Irie is available only by on-campus members at [the 20th Online Class Information Exchange Meeting](/events/luncheon/2020-11-18/) page (in Japanese))
 - Using Zoom's "Annotate (Comment)" function
     - With Zoom, you can write handwritten "annotations (comments)" on a screen shared by screen sharing. You can also write on a blank whiteboard by selecting "Whiteboard" when sharing a screen. However, the function is limited, for example, you cannot scroll through the written content, so it is suited for quick writing.
-    - You can find an explanation of how to use Zoom's screen sharing in [the "Annotate while sharing screen" section of the Zoom page](/en/zoom/usage/screen_sharing/#screen-annotation).
+    - You can find an explanation of how to use Zoom's screen sharing in [the "Annotate while sharing screen" section of the Zoom page](/en/zoom/usage/screen_sharing/#Screen-Annotation).
     - Practical example: [Practical example of online writing on a board using a tablet or electronic whiteboard](http://noneq.c.u-tokyo.ac.jp/online_lecture.html) (Dr. Sagawa, Graduate School of Engineering)
 - Using other methods
     - [Using a single Windows tablet to handwrite on PowerPoint and other documents while streaming via Zoom](https://www.youtube.com/watch?v=gj-xBZEgt-A) (Dr. Sasatani, Kawahara Lab., Information Science and Technology): Video demonstrates various ways to handwrite on a tablet.

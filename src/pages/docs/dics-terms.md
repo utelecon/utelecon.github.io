@@ -31,7 +31,7 @@ redirect_from:
     - 提供条件：[トラストセンター](https://jp.mathworks.com/company/trust-center.html?s_tid=gf_tc)
 - [UTokyo Account 本人確認サービス](/utokyo_account/)
     - 提供事業者：東京大学情報システム本部
-    - 提供条件：[UTokyo Account の管理及び運用に関する細則](https://utelecon.adm.u-tokyo.ac.jp/utokyo_account/UTokyoAccountsaisoku.pdf)
+    - 提供条件：[UTokyo Account の管理及び運用に関する細則](/utokyo_account/UTokyoAccountsaisoku.pdf)
 - [LinkedIn Learning](/lil/)
     - 提供事業者：LinkedIn Corporation
     - 提供条件：[利用規約](https://jp.linkedin.com/legal/user-agreement?trk=homepage-learning_footer-user-agreement)

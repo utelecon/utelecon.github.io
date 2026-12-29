@@ -43,4 +43,4 @@ In order for work to go smoothly, it is also important to promote extracurricula
 - **[How to Start an Online Study Group](/en/articles/student-communication/)**: This page introduces how students can create their own online study groups, as well as tools useful in doing this.
 - **[Preparing an Online Group Presentation](/en/articles/group-presentation/)**
 - **[Online Tools for Club Activities](/en/articles/club-activity/)**: Here we introduce different possible approaches and online tools for holding exchange, particularly for students engaged in club activities.
-- **[Manage Your Schedule with Online Tools](/articles/en/schedule-management/)**
+- **[Manage Your Schedule with Online Tools](/en/articles/schedule-management/)**
