@@ -12,11 +12,11 @@ breadcrumb:
 
 この半年ほどの期間で、**生成系人工知能(Generative AI)**が複数発表され、社会的に大きな注目を集めています。基本的には、インターネット上などに存在する既存の文章や画像イメージを大量に機械学習し、これに強化学習を組み合わせなどして、一定レベルの品質の文章や画像を生成するシステムです。とくに、2022年11月に公開され、話題になった大規模言語モデル**ChatGPT**はバージョンが更新され、最新の**GPT-4**では生成される文章などの質や正確性が著しく向上しています[^1]。
 
-[^1]: “GPT4 technical report.” arXiv:2303.08774 \[cs.CL\] (2023) OpenAI [https://doi.org/10.48550/arXiv.2303.08774](https://doi.org/10.48550/arXiv.2303.08774)
+[^1]: "GPT4 technical report." arXiv:2303.08774 \[cs.CL\] (2023) OpenAI [https://doi.org/10.48550/arXiv.2303.08774](https://doi.org/10.48550/arXiv.2303.08774)
 
 これらの生成系AIは、平和的かつ上手に制御して利用すれば、人類の言語活動や知的創作活動の一部を補完し、私たちのwell-being向上に大きく寄与することができるでしょう。一方で、生成系AIには技術的な課題も存在しており、今後の社会への悪影響も懸念されています。実際、2023年3月末にはテスラ創業者のイーロン・マスク氏やアップル創業メンバーのスティーブ・ウォズニアック氏、歴史学者のユヴァル・ノア・ハラリ氏らが、半年間人工知能の開発を凍結し、管理しながら開発すべきであるとの公開書簡を発表しています。多くの分野の学者が社会の大変革を予感しており、原子力やコンピューターの登場ぐらいのインパクトがあるだろうと語っています。私は分子生物学や合成生物学が専門ですが、この分野でいうと「組換えDNA技術」の登場に匹敵する変革ではないでしょうか。この時も、研究者が一度立ち止まり、カリフォルニアのアシロマで会議を行い、研究のガイドラインを策定しました。AI分野でも2017年に**アシロマAI23原則**が発表されましたが[^2]、生成系AIの最近の進歩を踏まえ、再度ガイドラインが見直されるかもしれません。
 
-[^2]: “The Asilomar AI Principles” [https://futureoflife.org/open-letter/ai-principles/](https://futureoflife.org/open-letter/ai-principles/)
+[^2]: "The Asilomar AI Principles"[https://futureoflife.org/open-letter/ai-principles/](https://futureoflife.org/open-letter/ai-principles/)
 
 このお知らせでは、東京大学の学生や教職員が生成系AIに対してどのように向き合うべきか、現在の状況（急速に変化している最中ですが）を踏まえ、第一報として情報を共有したいと思います。生成系AIには複数のシステムが存在しますが、以下では話を単純化するためにChatGPTを中心に議論を進めます。
 
@@ -48,7 +48,7 @@ ChatGPTに送った質問の文章も、ChatGPTのシステムに蓄積され、
 
 しかしながら、生成系AIを有害な存在であるとして利用禁止する（イタリア、米国の事例など）だけでは問題は解決しません。秘密裏に開発が進行する可能性や、地下で悪用されることも懸念されます。人類はこの数ヶ月でもうすでにルビコン川を渡ってしまったのかもしれないのです。むしろ、**どのようにしたら問題を生じないようにできるのか、その方向性を見出すべく行動することが重要**であると思います。何にせよ、大きな変革の時期に来ていると考えられますので、本学構成員の皆様は、この変化を傍観するだけでなく、**大規模言語モデルに「創発」**（能力が突然飛躍的に向上すること）**が起きた[^3]原因を考察**したり、生成系AIがもたらす様々な社会の変化を先取りし、積極的に**良い利用法や新技術、新しい法制度や社会・経済システムなどを見出**していくべきではないでしょうか。今後、生成系AIの活用法や問題点、改善策などについて、**学内で**（本部・教育システム整備検討WG、情報システム本部などを介して）**議論の機会を設ける予定**です。このような対話を通じて、是非社会とともにより良い世界の構築に貢献して頂きたいと願っています。
 
-[^3]: “Characterizing Emergent Phenomena in Large Language Models.” Google Research. Blog (2022) Wei J. Tay Y., [https://ai.googleblog.com/2022/11/characterizing-emergent-phenomena-in.html](https://ai.googleblog.com/2022/11/characterizing-emergent-phenomena-in.html)
+[^3]: "Characterizing Emergent Phenomena in Large Language Models."Google Research. Blog (2022) Wei J. Tay Y., [https://ai.googleblog.com/2022/11/characterizing-emergent-phenomena-in.html](https://ai.googleblog.com/2022/11/characterizing-emergent-phenomena-in.html)
 
 ---
 

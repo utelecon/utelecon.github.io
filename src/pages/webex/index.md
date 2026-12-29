@@ -38,22 +38,22 @@ Webexは，一般的にはWebex Meetingsが使われていますが，他にもW
 学内の「情報システムゼミ」にて講義形式でWebexの使い方を説明した際の資料を掲載しています．
 
 - **Webex の便利な使い方…こんなときどうすればいいの？**（2023年7月26日）
-    1. [Webex の便利な使い方.pdf](pdf/20230726_Seminar.pdf)
+    1. [Webex の便利な使い方.pdf](./pdf/20230726_Seminar.pdf)
 - **ウェブ会議にも代替オプションを！～コミュニケーションの継続に備えるために、 Cisco Webexの良さをお伝えします～**（2023年5月25日）
-    1. [ウェブ会議にも代替オプションを！.pdf](pdf/20230525_Seminar.pdf)
+    1. [ウェブ会議にも代替オプションを！.pdf](./pdf/20230525_Seminar.pdf)
 - **Webex Webinars 応用編 ～ 便利な使い方をご紹介 ～**（2022年12月13日）
-    1. [Webex Webinars 応用編.pdf](pdf/20221213_Seminar.pdf)
-    1. [【詳細】Webex Webinars 応用編.pdf](pdf/20221213_Seminar_detailed.pdf)
+    1. [Webex Webinars 応用編.pdf](./pdf/20221213_Seminar.pdf)
+    1. [【詳細】Webex Webinars 応用編.pdf](./pdf/20221213_Seminar_detailed.pdf)
 - **Webex Webinars セミナー（基礎編）**（2022年10月14日）
-    1. [Webex Webinarsとは.pdf](pdf/20221014_Seminar_1_Intro.pdf)
-    1. [事前準備.pdf](pdf/20221014_Seminar_2_Prep.pdf)
-    1. [基本操作.pdf](pdf/20221014_Seminar_3_Basic.pdf)
+    1. [Webex Webinarsとは.pdf](./pdf/20221014_Seminar_1_Intro.pdf)
+    1. [事前準備.pdf](./pdf/20221014_Seminar_2_Prep.pdf)
+    1. [基本操作.pdf](./pdf/20221014_Seminar_3_Basic.pdf)
 - **Webexセミナー**（2022年2月18日）
-    1. [はじめに.pdf](pdf/20220218_Seminar_1_Intro.pdf)
-    1. [Webex事前準備.pdf](pdf/20220218_Seminar_2_Prep.pdf)
-    1. [Webex基本操作.pdf](pdf/20220218_Seminar_3_Basic.pdf)
-    1. [Webex応用操作.pdf](pdf/20220218_Seminar_4_Advanced.pdf)
-    1. [Webexノウハウ.pdf](pdf/20220218_Seminar_5_Tips.pdf)
+    1. [はじめに.pdf](./pdf/20220218_Seminar_1_Intro.pdf)
+    1. [Webex事前準備.pdf](./pdf/20220218_Seminar_2_Prep.pdf)
+    1. [Webex基本操作.pdf](./pdf/20220218_Seminar_3_Basic.pdf)
+    1. [Webex応用操作.pdf](./pdf/20220218_Seminar_4_Advanced.pdf)
+    1. [Webexノウハウ.pdf](./pdf/20220218_Seminar_5_Tips.pdf)
 
 ## 利用方法
 
@@ -61,37 +61,37 @@ Webexは，一般的にはWebex Meetingsが使われていますが，他にもW
 
 1. 開催者から会議室の情報（URLなど）を得る．
     - 授業の場合は[授業URLの連絡方法（学生向け）](/oc/url/)をご参照ください．
-1. [会議室へ参加](join_meeting/)
-	- 会議室によっては[東京大学のアカウントへのサインイン](signin/)が必要です．
+1. [会議室へ参加](./join_meeting/)
+	- 会議室によっては[東京大学のアカウントへのサインイン](./signin/)が必要です．
 	- 主催者が明示的に「開始」するまで他の参加者はつなげません
 1. 会議室を使う
-	* [ミーティング・ウェビナーでできること（開催者・参加者共通）](do_webex/)
+	* [ミーティング・ウェビナーでできること（開催者・参加者共通）](./do_webex/)
 
 ### Webex Meetingsの開催
 
-1. [東京大学のアカウントへのサインイン](signin/)
-1. [会議室を作成](create_meeting/)
+1. [東京大学のアカウントへのサインイン](./signin/)
+1. [会議室を作成](./create_meeting/)
 1. 会議室の情報（URLなど）を参加者に周知
     - 授業の場合は[授業URLの連絡方法（教員向け）](/faculty_members/url/)をご参照ください．
-1. [会議室を開始](open_meeting/)
+1. [会議室を開始](./open_meeting/)
 	* 開催者が明示的に「開始」するまで他の参加者はつなげません
 1. 会議室を使う
-	* [ミーティング・ウェビナーでできること（開催者・参加者共通）](do_webex/)
-	* [ミーティング・ウェビナーでできること（開催者限定）](do_webex_host/)
+	* [ミーティング・ウェビナーでできること（開催者・参加者共通）](./do_webex/)
+	* [ミーティング・ウェビナーでできること（開催者限定）](./do_webex_host/)
 
 ### Webex Webinars
 
 基本的な流れはWebex Meetingsと同じです．
 
-- （開催者）[ウェビナーを作成](create_events/)
-- （開催者）[ウェビナーを開始](open_events/)
-- （参加者）[ウェビナーへ参加](join_events/)
-- [ミーティング・ウェビナーで出来ること（開催者・参加者共通）](do_webex/)
-- [ミーティング・ウェビナーでできること（開催者限定）](do_webex_host/)
+- （開催者）[ウェビナーを作成](./create_events/)
+- （開催者）[ウェビナーを開始](./open_events/)
+- （参加者）[ウェビナーへ参加](./join_events/)
+- [ミーティング・ウェビナーで出来ること（開催者・参加者共通）](./do_webex/)
+- [ミーティング・ウェビナーでできること（開催者限定）](./do_webex_host/)
 
 ### テレビ会議システムからの利用
 
-- [Webexではないテレビ会議システムで利用する](do_webex_vc/)
+- [Webexではないテレビ会議システムで利用する](./do_webex_vc/)
 
 
 ## WebexでSlidoを利用する
@@ -99,14 +99,13 @@ Webexは，一般的にはWebex Meetingsが使われていますが，他にもW
 - Webexでは，開催中にSlidoを起動して直接操作することができます．操作はウェブで利用する時と同じです．Slidoについての一般的な説明・操作方法は[「Slido」](/slido/)をご覧下さい．
 - 利用における注意事項
 	- End-to-End Encrypted Meetingでは利用できません．
-	- Events (classic)では利用できません．
 	- 主催者のみSlidoを起動できます．(共同主催者は起動できません．)
 	- 主催者はデスクトップアプリからSlidoを起動する必要があります．（モバイルアプリ・ウェブアプリでは起動できません．）
 	- 参加者はデスクトップ，モバイル，ウェブ版のアプリで使用できます．
-- [できる事(主催者/参加者共通)](do_webex/#slidoを操作する)
+- [できる事(主催者/参加者共通)](./do_webex/#slidoを操作する)
 	- ライブ投票・アンケート(Polls)
 	- Q&A
-- [できる事(主催者)](do_webex_host/#slidoを起動する)
+- [できる事(主催者)](./do_webex_host/#slidoを起動する)
 	- 事前に主催者のSlidoイベント一覧のページで用意したイベントの開催
 	- イベントの新規作成
 	- ライブ投票・アンケート(Live Poll)の追加
@@ -115,4 +114,3 @@ Webexは，一般的にはWebex Meetingsが使われていますが，他にもW
 ---
 
 このページに掲載している資料の一部は，三菱電機システムサービス株式会社から提供いただいています．
-

@@ -8,8 +8,6 @@ import ArrowOverlay from "@components/utils/ArrowOverlay.astro";
 import AltAddMethod from "@components/en/mfa/AltAddMethod.mdx";
 import SigninAnotherMethod from "@components/en/mfa/SigninAnotherMethod.mdx";
 
-<div class="box">Starting from March 12, 2024, <a href="/en/notice/2024/02-utac-auth-improvement/">using the FIDO security key with multi-factor authentication for UTokyo Account will be made more convenient.</a></div>
-
 ## Introduction
 
 This page explains how to use FIDO security keys for multi-factor authentication for UTokyo Accounts, including precautions, registration, and usage. FIDO (Fast IDentity Online) is a new technology that is being promoted to improve the security when signing-in for online services. It is a sign-in method that does not share confidential information such as passwords and PINs with servers, thus reducing the risk of information leakage, while allowing a smooth operation without requiring the use of applications other than a browser. 
@@ -20,7 +18,7 @@ FIDO can be classified into two main types: one that uses a dedicated device cal
 ## Unavailability for some OS or browsers combinations
 {:#unsupported-os-browser}
 
-FIDO is not available for some combinations of operating systems and browsers, such as Google Chrome on Android or Firefox on Linux. As of May 2024, FIDO is available for the following OS and browser combinations:
+FIDO is not available for some combinations of operating systems and browsers, such as Google Chrome on Android or Firefox on Linux. As of December 2026, FIDO is available for the following OS and browser combinations:
 
 - Windows - Google Chrome
 - Windows - Microsoft Edge
@@ -47,18 +45,18 @@ It is assumed that the FIDO security key will be registered as the second or sub
   <AltAddMethod selection="Passkey" />
   <li>
     When the "Sign in faster with your face, fingerprint, or PIN" screen appears, click Next.
-    ![](passkey_prompt_en.png)
+    ![](./passkey_prompt_en.png)
   </li>
   <li>
     The screen will transition to "Setting up your passkey". Click Next (it may also proceed to the next screen automatically).
-    ![](passkey_setup.png)
+    ![](./passkey_setup.png)
   </li>
   <li>
     Follow the on-screen instructions to complete the security key setup. Specifically, you will be asked to add the security key, set a PIN or biometric authentication, or tap the security key.
   </li>
   <li>
      After setting up the security key, give a name to the security key.
-     ![](name_security_key.png)
+     ![](./name_security_key.png)
   </li>
 </ol>
 

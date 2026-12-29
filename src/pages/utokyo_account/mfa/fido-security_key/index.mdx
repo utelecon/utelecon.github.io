@@ -8,8 +8,6 @@ import ArrowOverlay from "@components/utils/ArrowOverlay.astro";
 import AltAddMethod from "@components/ja/mfa/common/AltAddMethod.mdx";
 import SigninAnotherMethod from "@components/ja/mfa/common/SigninAnotherMethod.mdx";
 
-<div class="box">2024年3月12日（予定）から，UTokyo Accountの多要素認証で<a href="/notice/2024/02-utac-auth-improvement/">さらに便利にFIDOセキュリティキーを利用できるようになりました</a>．</div>
-
 ## はじめに
 
 このページでは，UTokyo Accountの多要素認証にFIDOセキュリティキーを利用する方法について，注意事項や登録方法，利用方法について説明しています．FIDO（Fast IDentity Online）とは，オンラインサービスでのサインインのセキュリティ向上のために普及が進められている新しい技術の一つであり，パスワードやPINのような秘密情報をサーバーと共有せずにサインインを行うため情報漏洩のリスクが低く，ブラウザ以外にアプリなどを必要とせずスムーズに操作できる点で利便性が高いサインイン方法です．
@@ -19,7 +17,7 @@ import SigninAnotherMethod from "@components/ja/mfa/common/SigninAnotherMethod.m
 ## 一部のOS・ブラウザでは使えません
 {:#unsupported-os-browser}
 
-FIDOは，AndroidのFirefoxなど一部のOSとブラウザの組み合わせでは利用できません．2025年7月時点で利用できるOSとブラウザの組み合わせは，以下の通りです．
+FIDOは，AndroidのFirefoxなど一部のOSとブラウザの組み合わせでは利用できません．2026年12月時点で利用できるOSとブラウザの組み合わせは，以下の通りです．
 
 - Windows - Google Chrome
 - Windows - Microsoft Edge
@@ -49,18 +47,18 @@ FIDOセキュリティキーは，2個目以降の本人確認方法として登
   <AltAddMethod selection="「パスキー」" />
   <li>
     「Sign in faster with your face, fingerprint, or PIN」という画面が表示されるので，「次へ」を押してください．
-    ![](passkey_prompt.png)
+    ![](./passkey_prompt.png)
   </li>
   <li>
     画面が遷移し，「パスキーを設定しています」という画面が表示されるので，「次へ」を押してください（自動で 6. に進むこともあります）．
-    ![](passkey_setup.png)
+    ![](./passkey_setup.png)
   </li>
   <li>
     画面の指示に従って，セキュリティキーの設定を完了してください．具体的には，セキュリティキーの接続や，PINあるいは生体認証の設定，セキュリティキーのタップなどが求められます．
   </li>
   <li>
     セキュリティキーの設定が完了したら，セキュリティキーに名前を付けてください．
-    ![](name_security_key.png)
+    ![](./name_security_key.png)
   </li>
 </ol>
 

@@ -16,7 +16,7 @@ import PrelinkingIdentMyna from "@components/ja/systems/utokyo_account/Prelinkin
 
 - **UTokyo Account** is a university-wide account that is required to use the ICT systems of the University of Tokyo. Students, faculty and staff of the University of Tokyo are required to sign in with this account to use various ICT systems.
   - Even if you do not currently have an account, you can receive a UTokyo Account if you are a member of an organization that has been accepted and managed by the university. If you wish to obtain an account, please contact the relevant office of your department (students should contact the academic office, and faculty and staff members should contact the personnel department).
-- The username of UTokyo Account is represented by a 10-digit number and is also called the **“Common ID”**. In the ICT systems, a 10-digit Common ID followed by `@utac.u-tokyo.ac.jp`, which indicates that you are a member of the University of Tokyo, is sometimes used, such as `0123456789@utac.u-tokyo.ac.jp`.
+- The username of UTokyo Account is represented by a 10-digit number and is also called the **"Common ID”**. In the ICT systems, a 10-digit Common ID followed by `@utac.u-tokyo.ac.jp`, which indicates that you are a member of the University of Tokyo, is sometimes used, such as `0123456789@utac.u-tokyo.ac.jp`.
   - The "10-digit Common ID + `@utac.u-tokyo.ac.jp`" is not an email address that can be used normally.
   - System notification emails sent to "10-digit Common ID + `@utac.u-tokyo.ac.jp`" may be forwarded to [the ECCS Cloud Email (Google Workspace)](/en/google/), but you cannot send emails using "10-digit Common ID + `@utac.u-tokyo.ac.jp`".
 - For more information on the services available through the UTokyo Account, please see the **[UTokyo Account Service Directory](https://login.adm.u-tokyo.ac.jp/utokyoaccount/)** and [the "Systems of the University of Tokyo" page](/en/systems/).
@@ -28,7 +28,7 @@ import PrelinkingIdentMyna from "@components/ja/systems/utokyo_account/Prelinkin
 
 <ChangePassword variant="individual" />
 
-### Setting up “Multi-Factor Authentication for your UTokyo Account”
+### Setting up "Multi-Factor Authentication for your UTokyo Account”
 
 <MFA />
 
@@ -60,17 +60,17 @@ This section explains how to sign in to various ICT systems using your UTokyo Ac
 
 When using the ICT systems, if the following sign-in screen (with an image of Akamon Gate) appears, you need to sign in with your UTokyo Account. Please follow these steps to sign in:
 
-![](img/signin-akamon.png){:.small.center.thin-border}
+![](./img/signin-akamon.png){:.small.center.thin-border}
 1. Enter "10-digit Common ID + `@utac.u-tokyo.ac.jp`" in the input field, then click "Next."
 1. When the screen shown in the bottom-left screenshot appears, enter your password and click "Sign in."
 1. If the "Verify your identity" screen shown in the bottom-right screenshot or the "Approve sign in request" screen appears, follow the on-screen instructions to complete the multi-factor authentication.
 1. You will be signed in and redirected to the system page you are trying to access.
 
-<figure class="gallery">![](img/password-akamon.png){:.small.center.thin-border}![](img/mfa-akamon.png){:.small.center.thin-border}</figure>
+<figure class="gallery">![](./img/password-akamon.png){:.small.center.thin-border}![](./img/mfa-akamon.png){:.small.center.thin-border}</figure>
 
 Additionally, during sign-in, you may see a screen like the following. In this case, please select the item labeled "10-digit Common ID + `@utac.u-tokyo.ac.jp`".
 
-![](img/signin-select-account.png){:.small.center.thin-border}
+![](./img/signin-select-account.png){:.small.center.thin-border}
 
 Many of the ICT systems that allow users to sign in using their UTokyo Account are linked to each other, so that once a user has signed in with their username and password on one ICT system, the user does not subsequently need to enter the username and password to use another ICT system. This behavior is called **Single Sign-On (SSO)**.
 
@@ -97,7 +97,7 @@ If you forget your UTokyo Account password, you can sign back into your account 
 If you have registered your email address in advance on one of the following, you can reset your password using that email address.
 
 - [Security info page](https://mysignins.microsoft.com/security-info?domain_hint=univtokyo.onmicrosoft.com).
-*This email address is registered during [the step 1 of Setting up Multi-Factor Authentication](mfa/initial/#first). If you wish to register directly on this page, please follow the steps below.
+*This email address is registered during [the step 1 of Setting up Multi-Factor Authentication](./mfa/initial/#first). If you wish to register directly on this page, please follow the steps below.
   1. Access [Security info page](https://mysignins.microsoft.com/security-info?domain_hint=univtokyo.onmicrosoft.com).
   1. Click "Add sign-in method" button.
   1. In the "Which method would you like to add?" field, select "Email" and click "Add".
@@ -113,7 +113,7 @@ The procedure for resetting the password is as follows.
 1. The following "Get back into your account" will appear. Enter "10-digit Common ID + `@utac.u-tokyo.ac.jp`" in the "Email or Username" field, and the text in the image below it, then press "Next".
     ![](./img/reset.png)
     <details>
-	    <summary>When the error message “You can't reset your own password because you haven't registered for password reset.” appears</summary>
+	    <summary>When the error message "You can't reset your own password because you haven't registered for password reset."appears</summary>
 	  Since your email address is not registered in the system, a notification email cannot be sent to you and therefore your password cannot be reset. Please [reissue a password from the help desks](#reissue-password). Once your password has been reissued, please register your email address in UTAS (for students) or Personnel Information MyWeb (for faculty and staff).
     </details>
 1. Confirm that a part of your pre-registered email address is displayed. You will receive an email notification with a confirmation code to reset your password.
@@ -132,7 +132,7 @@ To use this service, you must meet all of the following conditions:
 - You have completed the pre-link process for the UTokyo Account Identity Verification Service.
   - Please note that you must complete the pre-link process **before** you become unable to log in having forgotten your password.
 - The verification method set for multi-factor authentication (MFA) is accessible.
-  - If it is not accessible, please [reregister your verification method for MFA](mfa/reregister/) first.
+  - If it is not accessible, please [reregister your verification method for MFA](./mfa/reregister/) first.
 - You have the following items on hand:
   - Your My Number Card (with a valid electronic certificate of user proof).
   - A smartphone capable of reading your My Number Card (with the digital identification app installed).
@@ -147,13 +147,13 @@ The following steps can be performed on either a PC or a smartphone, but using a
 1. Access the "UTokyo Account Identity Verification Service" link below.
    **[UTokyo Account Identity Verification Service](https://identification.adm.u-tokyo.ac.jp/verify/)**{:.box.center}
 1. Click "Verify identity with My Number Card" and follow the on-screen instructions to complete the identity verification.
-   ![](img/mynumber_verification.png){:.small.center.thin-border}
+   ![](./img/mynumber_verification.png){:.small.center.thin-border}
 1. Click "Request to reregistration of MFA (multi-factor authentication) or reset password for your UTokyo Account".
-   ![](img/request-password-reset.png){:.small.center.thin-border}
+   ![](./img/request-password-reset.png){:.small.center.thin-border}
 1. In the "Select the items you would like to issue" field, select "Password (forget password)" and then click "Issue a password".
-   ![](img/issue-password.png){:.small.center.thin-border}
+   ![](./img/issue-password.png){:.small.center.thin-border}
 1. A "Your password has been issued" message will appear. Copy the temporary password provided, then access a page that requires UTokyo Account authentication (e.g., [Security info page](https://mysignins.microsoft.com/security-info)).
-   ![](img/password-issue-complete.png){:.small.center.thin-border}
+   ![](./img/password-issue-complete.png){:.small.center.thin-border}
 1. On the sign-in screen, enter your UTokyo Account (your 10-digit Common ID followed by `@utac.u-tokyo.ac.jp`) and the temporary password.
 
    <details>
@@ -171,7 +171,7 @@ The following steps can be performed on either a PC or a smartphone, but using a
 
 1. You will be prompted to verify your identity using multi-factor authentication (MFA). The steps vary depending on the verification method, so please follow the on-screen instructions.
 1. After you sign in, you will be prompted to update your password. In the "Current password" field, enter the temporary password you copied. In the "New password" and "Confirm password" fields, enter your new password, and then click "Sign in".
-   ![](img/update-password.png){:.small.center.thin-border}
+   ![](./img/update-password.png){:.small.center.thin-border}
 
 #### Reissue a password from the help desks
 {:#reissue-password}
@@ -183,14 +183,12 @@ If you have not registered your email address, or if the above procedure does no
     - If you are a first-year undergraduate student who has not yet received your student ID card, please bring your admission notification letter with you.
 - For faculty and staff members: personnel office of your department
 
-*Previously, ECCS Help Desks also accepted password reissuance requests, but due to repeated violations of the request guidelines, we have ended this service as of May 2025.
-
 After completing the procedures, you will receive a "Notification regarding password for the UTokyo Account" containing your initial password. Please change your initial password to a new one, referring to "Task: Change the initial password" in [How to start using UTokyo Account](#procedures). (You cannot use the ICT services with your initial password.)
 
 ## Multi-Factor Authentication (MFA)
 {:#mfa}
 
-UTokyo Account has adopted the use of **Multi-Factor Authentication (MFA)**. If you set up Multi-Factor Authentication, you will be asked to confirm your identity via SMS or an authentication application in addition to your password, when signing in to your account. For more information, please refer to the [Using Multi-Factor Authentication for UTokyo Accounts](mfa/) page.
+UTokyo Account has adopted the use of **Multi-Factor Authentication (MFA)**. If you set up Multi-Factor Authentication, you will be asked to confirm your identity via SMS or an authentication application in addition to your password, when signing in to your account. For more information, please refer to the [Using Multi-Factor Authentication for UTokyo Accounts](./mfa/) page.
 
 ## UTokyo Account Identity Verification Service
 {:#ident-myna}

@@ -60,18 +60,18 @@ import PrelinkingIdentMyna from "@components/ja/systems/utokyo_account/Prelinkin
 
 東京大学の情報システムを利用する際，次の画像のようにサインインを要求する画面が表示された場合には，UTokyo Accountによるサインインが必要です．以下の手順に従ってサインインを行ってください．
 
-![](img/signin-akamon.png){:.small.center.thin-border}
+![](./img/signin-akamon.png){:.small.center.thin-border}
 
 1. 入力欄にUTokyo Account（数字10桁の共通ID + `@utac.u-tokyo.ac.jp`）を入力し，「次へ」を押してください．
 1. 左下の画面が表示されたら，パスワードを入力し，「サインイン」を押してください．
 1. 右下のような「IDを確認する」または「サインイン要求を承認」という画面が表示されたら，画面の指示に従って多要素認証の本人確認を行ってください．
 1. サインインが行われ，利用しているシステムのページに移動します．
 
-<figure class="gallery">![](img/password-akamon.png){:.small.center.thin-border}![](img/mfa-akamon.png){:.small.center.thin-border}</figure>
+<figure class="gallery">![](./img/password-akamon.png){:.small.center.thin-border}![](./img/mfa-akamon.png){:.small.center.thin-border}</figure>
 
 また，サインインの際，次のような画面が表示されることもあります．この場合は同様に「10桁の共通ID＋`@utac.u-tokyo.ac.jp`」と書かれた項目を選択してください．
 
-![](img/signin-select-account.png){:.small.center.thin-border}
+![](./img/signin-select-account.png){:.small.center.thin-border}
 
 なお，UTokyo Accountでサインインする情報システムの多くは互いに連携しており，最初にひとつの情報システムでユーザ名とパスワードを入力してサインインすると，それ以降に別の情報システムを利用する際にはユーザ名とパスワードの入力が不要になります．これを**シングルサインオン** (Single Sign-On, SSO) といいます．
 
@@ -114,7 +114,7 @@ UTokyo Accountのパスワードを忘れた場合には，次のような手順
 
 1. **[パスワード再設定用のページ](https://passwordreset.microsoftonline.com/?whr=univtokyo.onmicrosoft.com)**にアクセスしてください．
 1. 以下のような「アカウントを回復する」という画面が表示されるので，「メールまたはユーザ名」の欄に「10桁の共通ID＋`@utac.u-tokyo.ac.jp`」を，その下の欄に画像の文字を入力してから「次へ」を押してください．
-    ![](img/reset.png)
+    ![](./img/reset.png)
     <details>
     	<summary>「パスワードのリセットを登録していないため、自分でパスワードをリセットすることはできません」と表示され，再設定ができない場合</summary>
 	システムにメールアドレスが登録されていないため，通知メールを送信することができず，したがってパスワードの再設定ができません．<a href="#reissue-password-ident-myna">UTokyo Account 本人確認サービスを利用してパスワードを再発行</a>するか，<a href="#reissue-password">窓口でパスワードを再発行</a>してください．
@@ -133,7 +133,7 @@ UTokyo Accountのパスワードを忘れた場合には，次のような手順
 - **[UTokyo Account 本人確認サービスの事前連携](./ident-myna/link/)が完了していること．**
 	- パスワードを忘れてサインインできなくなる**前**に事前連携が完了している必要がありますので，ご注意ください．
 - 多要素認証で設定している本人確認方法が利用できること．
-	- 利用できない場合は，先に[多要素認証の本人確認方法を再登録](mfa/reregister/)してください．
+	- 利用できない場合は，先に[多要素認証の本人確認方法を再登録](./mfa/reregister/)してください．
 - 以下のものがお手元にそろっていること．
 	- ご自身のマイナンバーカード（有効な利用者証明用電子証明書が搭載されたもの）
 	- マイナンバーカードの読み取りに対応したスマートフォン（デジタル認証アプリがインストール済みであること）
@@ -146,13 +146,13 @@ UTokyo Accountのパスワードを忘れた場合には，次のような手順
 1. 以下の「UTokyo Account本人確認サービス」にアクセスしてください．
 **[UTokyo Account本人確認サービス](https://identification.adm.u-tokyo.ac.jp/verify/)**{:.box.center}
 1. 「マイナンバーカードで本人確認」を押して，画面に表示される手順に従って本人確認を完了させてください．
-![](img/mynumber_verification.png){:.small.center.thin-border}
+![](./img/mynumber_verification.png){:.small.center.thin-border}
 1. 「UTokyo Accountの多要素認証の再設定、パスワードのリセットを申請する」を押してください．
-![](img/request-password-reset.png){:.small.center.thin-border}
+![](./img/request-password-reset.png){:.small.center.thin-border}
 1. 「発行したいものを選んでください」の欄で「パスワード（パスワードを忘れた）」を選択して，「パスワードを発行する」を押してください．
-![](img/issue-password.png){:.small.center.thin-border}
+![](./img/issue-password.png){:.small.center.thin-border}
 1. 「パスワードが発行されました」と表示されます．表示された仮パスワードをコピーし，UTokyo Accountでの認証が必要なページ（例：[セキュリティ情報](https://mysignins.microsoft.com/security-info)）にアクセスしてください．
-![](img/password-issue-complete.png){:.small.center.thin-border}
+![](./img/password-issue-complete.png){:.small.center.thin-border}
 1. サインイン画面が表示されたら，UTokyo Account（10桁の共通ID＋`@utac.u-tokyo.ac.jp`）と仮パスワードを入力してください．
 	<details>
 	<summary>サインイン画面が表示されない場合</summary>
@@ -168,7 +168,7 @@ UTokyo Accountのパスワードを忘れた場合には，次のような手順
 	</details>
 1. 多要素認証の本人確認が行われます．本人確認方法により手順が異なりますので，画面の指示に従って操作してください．
 1. サインインが完了すると，パスワードの更新を求められます．「現在のパスワード」の欄に先ほどコピーした仮パスワードを，「新しいパスワード」の欄に新しく設定するパスワードを入力して，サインインを押してください．
-![](img/update-password.png){:.small.center.thin-border}
+![](./img/update-password.png){:.small.center.thin-border}
 
 #### 窓口でパスワードを再発行する
 {:#reissue-password}
@@ -180,14 +180,12 @@ UTokyo Accountのパスワードを忘れた場合には，次のような手順
     - 学部1年生の新入生の方で，まだ学生証を受け取っていない場合は，合格通知書を持参してください．
 - 教職員の方は，所属する部局の人事担当
 
-※以前はECCS窓口でも受け付けていましたが，お願いを守っていただけない方が多かったため，2025年5月より受付を終了しました．
-
 手続きを行うと，初期パスワードが記載された「パスワード通知書」が発行されます．「[UTokyo Accountを使い始めるには](#procedures)」の「作業：初期パスワードを変更する」を参考に，初期パスワードを新しいものに変更してください（初期パスワードのままでは，各種情報システムを利用することができません）．
 
 ## 多要素認証 (MFA)
 {:#mfa}
 
-UTokyo Accountでは**多要素認証** (Multi-Factor Authentication, MFA) を導入しています．多要素認証を設定すると，アカウントにサインインする際に，パスワードに加えて，SMSや専用のアプリ等での本人確認が要求されるようになります．詳細は[UTokyo Accountにおける多要素認証の利用について](mfa/)を参照してください．
+UTokyo Accountでは**多要素認証** (Multi-Factor Authentication, MFA) を導入しています．多要素認証を設定すると，アカウントにサインインする際に，パスワードに加えて，SMSや専用のアプリ等での本人確認が要求されるようになります．詳細は[UTokyo Accountにおける多要素認証の利用について](./mfa/)を参照してください．
 
 ## UTokyo Account本人確認サービスについて
 {:#ident-myna}

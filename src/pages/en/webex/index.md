@@ -76,7 +76,6 @@ The basic flow is the same as Webex Meetings.
 - When hosting a meeting, you can activate and use Slido directly in Webex. For general information on Slido and how to use it, see the page on [Slido](/en/slido/).
 - Points to consider when using Slido
   - Cannot be used for end-to-end encrypted meetings.
-  - Cannot be used in Webex Events (Classic).
   - Only the host can activate Slido (it cannot be launched by the cohost).
   - The host must launch Slido from the desktop version of the app (it cannot be launched in the mobile and web versions).
   - Other participants can operate Slido using the desktop, mobile, and web versions of the app.

@@ -5,7 +5,7 @@ breadcrumb:
 ---
 
 <div style="text-align: right;">
-December 25, 2025
+December 29, 2026
 </div>
 
 Cases of device loss or theft, such as during business trips, are on the rise. If you are not properly prepared or do not take the correct actions when a device is lost, the risk of information being stolen or misused increases. Please refer to the checklist below for preventive measures and steps to take in the event of loss.
@@ -70,9 +70,7 @@ If your Windows device is lost or stolen, you can remotely lock it to prevent un
 
 ##### Windows 10
 
-1. Open Settings.
-2. Select "Update & Security" and then "Find my device."
-3. Turn on "Find my device."
+Support for Windows 10 ended in October 2025, so please upgrade to Windows 11 before configuring your settings. For more details, see [Support for Windows 10 and certain Office apps is ending(only in Japanese)](/notice/2025/1014-win10office-eol/).
 
 #### How to Remotely Lock (if device is lost)
 
