@@ -21,7 +21,7 @@ The default setting allows only the host to share screens during meetings, but t
 If you provide screen-sharing access during a meeting, the screen-sharing capability is only valid for the meeting in progress. However, there is a way to extend its validity not only to the meeting in progress but also to all meetings that you host.
 
 1. Sign in to Zoom according to the steps in “[Signing in from the UTokyo Zoom Webpage](./../../../signin/#browser)”.
-2. Open the [Zoom web portal](https://zoom.us/profile/setting).
+2. Open the [Zoom web portal](https://zoom.us/profile/).
 3. Go to **Settings** and select the **Meeting** tab.
 ![](./img/2_setting.png){:.border}{:.medium}
 4. Once you confirm that the settings screen shown in the image is displayed, click “In-Meeting (Basic)".
@@ -51,7 +51,7 @@ During a meeting where multiple participants are allowed to share their screens,
 You can grant permission to all participants to forcibly switch to screen sharing not only in specific meetings in progress but also in all meetings you host.
 
 1. Sign in to Zoom according to the steps in “[Sign-in Methods for Zoom](./../../../signin/#browser)”.
-2. Open the [Zoom web portal](https://zoom.us/profile/setting).
+2. Open the [Zoom web portal](https://zoom.us/profile/).
 3. Go to **Settings** and select the **Meeting** tab.
 ![](./img/2_setting.png){:.border}{:.medium}
 4. Once you confirm that the settings screen shown in the image is displayed, click “In-Meeting (Basic)".
