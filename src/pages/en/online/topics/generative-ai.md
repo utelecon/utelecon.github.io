@@ -22,7 +22,7 @@ The provision status of Generative AI services for all students and faculties as
 Among the Generative AI services that the University of Tokyo has a university-wide contract for, there are mainly two chat-based services:
 
 - [Gemini](https://gemini.google.com/app)
-- [Microsoft 365 Copilot Chat](https://m365.cloud.microsoft/chat/)
+- [Microsoft Copilot Chat](https://copilot.cloud.microsoft/home)
 {:.cards}
 
 For these services, you can use the basic features equivalent to those of a paid contract with your UTokyo Account. Anyone with a UTokyo Account can use them. In addition, certain terms and conditions are established regarding data protection and other matters. (However, this information is as of March 2026. If there are changes to the actual available features or conditions, the rules and precautions for on-campus use may change. In particular, please constantly confirm that the data protection clauses are appropriate by yourself. In some cases, it may be necessary to explicitly perform opt-out operations.)
@@ -56,10 +56,10 @@ Among those services, these are the ones that the University of Tokyo has a univ
 
 #### Services with Advanced Features Specialized for Specific Functions, etc.
 
-- **[NotebookLM](https://notebooklm.google.com/)**
+- **[Gemini Notebook](https://notebook.google.com/)**
     - This is an assistance tool that uses the Gemini AI model to analyze materials you choose(PDFs, Google Docs, YouTube videos, webpages, etc.) and perform summarization, organization, question-answering, and document creation.
-- **Agent** and **Notebook** features of **[Microsoft 365 Copilot](https://m365.cloud.microsoft/chat/)**
-    - These are assistance tools that use an AI model generally similar to the one available in Microsoft 365 Copilot Chat to analyze materials you chose and execute specific tasks somewhat autonomously.
+- **Agent** and **Notebook** features of **[Microsoft Copilot](https://copilot.cloud.microsoft/home)**
+    - These are assistance tools that use an AI model generally similar to the one available in Microsoft Copilot Chat to analyze materials you chose and execute specific tasks somewhat autonomously.
     - This is provided to a limited number of faculty and staff members. As of March 2026, as part of the "Promotion of Operational Reform using Generative AI," it is only available to a small number of faculty and staff members participating in the [verification](https://univtokyo.sharepoint.com/sites/utokyoportal/Lists/ListNotification/DispForm.aspx?ID=9682) under certain conditions (signing in with UTokyo Account is required; accessible only to faculty and staff members).
 - **[TREE Summon Research Assistant beta](https://tokyo-summon-serialssolutions-com.utokyo.idm.oclc.org/#!/research_assistant)**
     - For details, please check the article "[New TREE Feature: Launch of Generative AI Tool 'Summon Research Assistant (BETA)'](https://www.lib.u-tokyo.ac.jp/en/library/literacy/news/20250828)".

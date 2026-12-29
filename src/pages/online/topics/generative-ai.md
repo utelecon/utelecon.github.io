@@ -22,7 +22,7 @@ title: 生成AI関連情報
 東京大学で全学的に契約している生成AIサービスの中で，チャット形式のものとして，主に以下の2つのサービスがあります．
 
 - [Gemini](https://gemini.google.com/app)
-- [Microsoft 365 Copilot Chat](https://m365.cloud.microsoft/chat/)
+- [Microsoft Copilot Chat](https://copilot.cloud.microsoft/home)
 {:.cards}
 
 上記の2つのサービスは，いずれも東京大学のアカウントで有償契約相当の基本的な機能が利用できるものです．UTokyo Accountを持っていれば誰でも利用できます．またデータ保護などについて，一定の規約が定められています．(ただし，これは2026年3月現在の情報であり，実際に使える機能や条件などの変更があった場合には，学内での利用のルールや注意に変化があるかもしれません．特に，データ保護条項については，ユーザ自身でも適切であるか，常に確認してください．場合によっては明示的にオプトアウトの操作を行うことなどが必要になるかもしれません．)
@@ -56,10 +56,10 @@ title: 生成AI関連情報
 
 #### 特定の機能に特化した高度な機能を有するサービスなど
 
-- **[NotebookLM](https://notebooklm.google.com/)**
+- **[Gemini Notebook](https://notebook.google.com/)**
     - GeminiのAIモデルを用いて，指定した資料等（PDF，Googleドキュメント，YouTubeの動画，ウェブページなど）を分析させ，要約，整理，質問応答，資料作成などができる，アシスタントツールです．
-- **[Microsoft 365 Copilot](https://m365.cloud.microsoft/chat/)**の**エージェント**機能，**ノートブック**機能
-    - Microsoft 365 Copilot Chatで利用できるのとおおむね同様のAIモデルを用いて，指定した資料等を分析させたり，特定のタスクをある程度自律的に遂行させたりできる，アシスタントツールです．
+- **[Microsoft Copilot](https://copilot.cloud.microsoft/home)**の**エージェント**機能，**ノートブック**機能
+    - Microsoft Copilot Chatで利用できるのとおおむね同様のAIモデルを用いて，指定した資料等を分析させたり，特定のタスクをある程度自律的に遂行させたりできる，アシスタントツールです．
     - 一部の教職員を対象として提供されています．2026年3月現在，「生成AIの活用による業務改革の推進」の一環として，少人数ではありますが一定の条件のもとで[検証](https://univtokyo.sharepoint.com/sites/utokyoportal/Lists/ListNotification/DispForm.aspx?ID=9682)に参加している教職員のみが利用できます(UTokyo Accountでのサインインが必要，教職員のみアクセス可能)．
 - [**TREE Summon Research Assistant beta**](https://tokyo-summon-serialssolutions-com.utokyo.idm.oclc.org/#!/research_assistant)
     - 詳しくは「[TREE新機能：生成AIツール「Summon Research Assistant（BETA版)」の提供開始](https://www.lib.u-tokyo.ac.jp/ja/library/literacy/news/20250828)」をご覧ください．
