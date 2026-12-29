@@ -6,7 +6,7 @@ When using UTokyo Slack, we recommend that you set up your profile appropriately
 
 The procedure for changing your profile is as follows (if you are using a PC).
 
-1. Press the “person” symbol in the upper right corner of the workspace screen.
+1. Press the "person" symbol in the upper right corner of the workspace screen.
 1. Select "Profile" from the menu that appears.
 1. Click on the "Edit" button to the right of your name.
 1. The edit screen will open, allowing you to make changes to each item in your profile. When finished, press the "Save Changes" button in the lower right corner.

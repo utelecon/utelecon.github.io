@@ -39,7 +39,7 @@ Windowsでは，OS標準機能のBitLockerを利用してドライブの暗号�
 
 ### macOSの場合
 
-macOSでは，OS標準機能のFileVaultを利用してドライブの暗号化が可能です．FileVaultは2018年以降に発売されたIntel製CPU搭載のMacと，Appleシリコン(M1〜M5)が搭載されたMacが対応しています．下記の手順でFileVaultを有効にできます．
+macOSでは，OS標準機能のFileVaultを利用してドライブの暗号化が可能です．FileVaultは2018年以降に発売されたIntel製CPU搭載のMacと，Appleシリコン(M1〜M6)が搭載されたMacが対応しています．下記の手順でFileVaultを有効にできます．
 
 1. メニューバー左端のアップルメニューから「システム設定」を選択し，「プライバシーとセキュリティ」をクリックしてください．
 2. 下にスクロールし，FileVaultをオンにします．その際に，パスワードを入力するように求められる場合があります．

@@ -10,15 +10,13 @@ In case you lose access to all verification methods and are unable to sign in to
 
 For security reasons, UTokyo Account mandates the use of multi-factor authentication. If you have a compelling reason not to use multi-factor authentication, please contact our [Support Desk](/en/support/email-form/).
 
-The "Reregistering Verification Method" procedure was renamed from the "Resetting" procedure in September 2022.
-
 ## Step 1: Check If Any Other Verification Methods Are Available
 
 When one of your verification methods becomes unavailable due to malfunction, phone model change, etc., and alternative methods are still available, you can use one of them for verification.
 
 In the verification screen that appears after entering your password, Click the "Having trouble? Sign in another way" or "Use a different verification option" or "I can't use my Microsoft Authenticator app right now" link.
 
-![](signin_with_another_method.png)
+![](./signin_with_another_method.png)
 
 A list of verification methods that you have set up (including the default sign-in method) will be displayed.
 
@@ -62,17 +60,17 @@ To use this service, you must meet all of the following conditions:
 **[UTokyo Account Identity Verification Service](https://identification.adm.u-tokyo.ac.jp/verify/)**{:.box.center}
 2. Follow the on-screen instructions to verify your identity with your My Number Card.
 3. Click "Request to reset multi-factor authentication and password for your UTokyo Account"
-![](myna-mfa-reset-button.png){:.medium}
+![](./myna-mfa-reset-button.png){:.medium}
 4. From the "Select the items you would like to issue" field, select "Temporary access password (re-set MFA)" and then click "Issue a password" below it.
-![](myna-issue-temp-access-pass-select.jpg){:.medium}
-![](myna-issue-temp-access-pass-button.png){:.medium}
+![](./myna-issue-temp-access-pass-select.jpg){:.medium}
+![](./myna-issue-temp-access-pass-button.png){:.medium}
 5. A temporary access pass (TAP) will be issued and displayed in the "Password" field. Please copy it.
-![](myna-copy-pass.png){:.medium}
+![](./myna-copy-pass.png){:.medium}
 6. Open "Security Info" from the link below.
 **[Security Info](https://mysignins.microsoft.com/security-info/)**{:.box.center}
 7. You will be asked to sign in. Enter your UTokyo Account ID for the ID and the temporary access pass you just issued for the password, then sign in.
-![](myna-utac-login.png){:.small}
-![](myna-enter-temp-access-pass.png){:.small}
+![](./myna-utac-login.png){:.small}
+![](./myna-enter-temp-access-pass.png){:.small}
 8. Follow the instructions in "[Step 2: Add Alternative Verification Methods](../initial/#alternative)" on the "[Initial Setup Procedures for UTokyo Account Multi-Factor Authentication](../initial/)" page to re-register your verification methods.
 9. You will now be able to sign in to your UTokyo Account using the newly registered verification method.
 

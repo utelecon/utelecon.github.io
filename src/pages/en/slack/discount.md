@@ -1,7 +1,7 @@
 ---
-title: Application for the “Slack for Education” program at the University of Tokyo
+title: Application for the "Slack for Education" program at the University of Tokyo
 breadcrumb:
-  title: Application for the “Slack for Education” program
+  title: Application for the "Slack for Education" program
 ---
 
 *This page is a guide to the procedures for making individually paid subscriptions to Slack.
