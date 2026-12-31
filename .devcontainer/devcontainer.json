@@ -36,5 +36,5 @@
       "onAutoForward": "notify"
     }
   },
-  "postCreateCommand": "npm ci",
+  "postCreateCommand": "npm ci"
 }
