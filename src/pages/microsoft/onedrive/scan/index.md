@@ -18,7 +18,7 @@ breadcrumb:
 ここでは，OneDriveアプリで紙媒体をPDFに変換する手順を説明します．以下の手順は全て，iPhone版・Android版どちらでも共通です．
 
 1. スマートフォンに以下のアイコンの「OneDrive」アプリをインストールしていない方は，アプリをインストールしてください．Androidの人はGoogle Playから，iPhoneの人はApp Storeからインストールできます．
-    ![](./img/onedrive_icon.png){:.extra-small.border}
+    ![](./img/onedrive_icon.png){:.extra-small .border}
 
 1. OneDriveアプリを開き，「サインイン」をタップしてください．（UTokyo Accountでサインイン済みでなければ）サインイン画面に移行するので，[UTokyo Accountを用いてMicrosoftのシステムにサインインする](/microsoft/signin/#instruction)を参考に，UTokyo Accountでサインインしてください．
 
